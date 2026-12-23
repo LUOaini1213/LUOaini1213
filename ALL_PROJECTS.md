@@ -33,7 +33,7 @@
 - **[Rail delay claim audit](https://github.com/LUOaini1213/sg-rail-delay-claims-audit)**: A synthetic claim rechecked from raw logs: 27 of 33 planted errors found, and the payment falls by 13%.
 - **[Station compliance register](https://github.com/LUOaini1213/sg-rail-station-compliance-register)**: 58 legal and code obligations of a generic station turned into 381 dated tasks; 16 entries are still unverified.
 - **[Rail operator contracts](https://github.com/LUOaini1213/sg-rail-commercial-arrangements)**: Who carries the risk in four contract types: the chance of a loss is 24% under net cost and 3% under a service fee. Placeholder terms.
-- **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms on one train: one method flags all four failures, before or during them, but raises 5.9 false alarms a week; a simple rule flags three at 0.9.
+- **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms for one train's air compressor: the most sensitive of four detectors reacts to all four leaks, at 5.9 false alarms a week, but early warning is not shown to beat chance.
 
 ### BIM, bridges and façades
 
@@ -111,7 +111,7 @@
 ### Product, service design and security
 
 - **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype that halves modelled task time. Not yet tested with users.
-- **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 46 acceptance scenarios and a release plan for one public service checker. Assumed team, no real sprint.
+- **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 51 acceptance scenarios and a release plan for one public service checker; 29 of the scenarios run automatically against a prototype. Assumed team, no real sprint.
 - **[App review analysis](https://github.com/LUOaini1213/keeta-review-voc)** ([live](https://luoaini1213.github.io/keeta-review-voc/)): 2,572 public reviews from 7 markets. Customer service leads the complaints in 5 of the 6 markets with enough data.
 - **[Security review of four repositories](https://github.com/LUOaini1213/oss-security-review)**: Six scanners over my own projects, every hit read, fixes pushed to three.
 - **[AI engineering questions in Chinese](https://github.com/LUOaini1213/ai-engineering-interview-questions-company-wise-zh)**: Chinese translation of a public question list (Apache-2.0).
@@ -151,5 +151,5 @@
 - **[Early warning for course dropouts](https://github.com/LUOaini1213/learning-analytics-oulad)**: 10.7 million learning-platform clicks replayed week by week; in one test intake, 78% of the students flagged first at day 28 were truly at risk, against 41% overall. UK distance learning.
 - **[Jobs and skills](https://github.com/LUOaini1213/sg-jobs-skills-insights)**: 1,977 job roles linked to occupations, vacancies and wages; the official code ranks first for 45% of coded roles.
 - **[Visitor arrivals forecast](https://github.com/LUOaini1213/sg-visitor-arrivals-forecast)**: Machine learning ties simple baselines 1 to 12 months ahead, and its 80% intervals held only 72.5% of the time after reopening.
-- **[Stress from a wrist sensor](https://github.com/LUOaini1213/wearable-stress-hrv)**: 15 public subjects: F1 0.87 for a new person and 0.94 after five minutes of personal calibration, but 0.37 in the worst case.
+- **[Stress from a wrist sensor](https://github.com/LUOaini1213/wearable-stress-hrv)**: Wrist heart rate is within 1.6 bpm of a chest ECG on average when it is valid. Stress detection scores F1 0.87 to 0.94 on 15 public subjects, but a rule that only reads the recording clock gets 0.98.
 - **[LP and MIP from scratch](https://github.com/LUOaini1213/lp-mip-from-scratch)**: My own solver, checked against HiGHS on every instance: how a problem is written matters more than the solver.
