@@ -17,7 +17,7 @@
 - **[Night road works in stages](https://github.com/LUOaini1213/sg-road-works-staging)**: Lane-closure plans for an invented scheme and their simulated traffic effect: at most 1.4 s more per car, if night demand is 30% of the morning peak.
 - **[Traffic signal controller](https://github.com/LUOaini1213/traffic-signal-controller)**: Written in C++20 with a separate safety layer. In simulation, 16% less delay than a fixed plan at low demand, 30% more at saturation.
 - **[Ramp-metering test bench](https://github.com/LUOaini1213/sim-eval-agent)**: Runs controllers in SUMO, traces each failure to its cause and re-checks the limits over 20 random runs.
-- **[Expressway weaving section](https://github.com/LUOaini1213/ce5203-aye-weaving)**: Course project: video counts, simulation and ramp metering. With entry delay counted, no strategy beats doing nothing in every run.
+- **[Expressway weaving section](https://github.com/LUOaini1213/ce5203-aye-weaving)**: Course project: video counts, simulation and ramp metering. With entry delay counted, ramp metering does worse than nothing in 11 of 12 runs.
 - **[Campus shuttle routing](https://github.com/LUOaini1213/campus-bus-routing)**: Time-dependent shortest paths; four solvers agree on 600 of 600 queries. Synthetic network.
 - **[Bus fleet audit](https://github.com/LUOaini1213/sg-bus-fleet-audit)**: Asset and maintenance records of a synthetic 607-bus fleet: 77 of 85 planted errors found, with 59 false alarms.
 - **[Autonomous shuttle routes](https://github.com/LUOaini1213/sg-av-route-readiness)** ([live](https://luoaini1213.github.io/sg-av-route-readiness/)): Desk assessment of three announced routes, down to a 459-row risk register. Public data only.
@@ -84,21 +84,21 @@
 - **[Civil Buddy](https://github.com/LUOaini1213/civil-buddy)**: AI workbench for civil, construction and tender work. Code computes coordinates and container counts; a person confirms high-risk work.
 - **[Civil Buddy for façade contractors](https://github.com/LUOaini1213/civil-buddy-sme)**: Links a tender's logistics clauses to the packing plan and hands what the plan cannot answer to a person. Team entry, 3rd in the SME category of the NUS-ISS Show Me Your Agents Hackathon 2026.
 - **[Counterask](https://github.com/LUOaini1213/counterask-webmcp)** ([live](https://luoaini1213.github.io/counterask-webmcp/)): A shop whose search tool asks back when the answer would be a guess. Reading the whole sentence raised the top-ten hit rate from 0.793 to 0.999 on 800 generated sentences; the current version scores 0.993 on a new set.
-- **[Glass Box](https://github.com/LUOaini1213/track1)**: Every agent run as a timeline, with secrets redacted and traces delivered even after a crash. Proof of concept.
+- **[Glass Box](https://github.com/LUOaini1213/track1)**: Every agent run as a timeline, with known secret patterns masked and trace delivery that resumes after a crash. Proof of concept.
 - **[Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant)**: Cited answers, digests and tool calls a person confirms, over a public mailing list. The best local model passes 61 of 74 tasks.
 - **[Ask the bus map](https://github.com/LUOaini1213/sg-transit-geo-assistant)**: Plain-English questions become checked, read-only SQL and a map layer. Best local model: 22 of 26 test questions.
 - **[Ask the zoning plan](https://github.com/LUOaini1213/sg-masterplan-assistant)**: Zoning questions become a query, a table and a map; 14 of 20 right on a blind first run. Two planning areas.
 - **[Building-code search](https://github.com/LUOaini1213/fm-knowledge-assistant)**: Finds the right clause first for 36 of 40 questions. Its answer check withheld every generated answer, so it works as a search tool.
-- **[EDA Copilot](https://github.com/LUOaini1213/eda-copilot)**: Answers chip-design flow questions with file and line, or stops and says why; 14 of 20 on questions kept out of tuning.
-- **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 test sessions than without its extra questions, for slightly longer dialogues. No model calls.
+- **[EDA Copilot](https://github.com/LUOaini1213/eda-copilot)**: Answers chip-design flow questions with the source passage, or stops and says why; 14 of 20 on questions kept out of tuning. No language model.
+- **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 simulated sessions than without its extra questions, for slightly longer dialogues. No model calls.
 - **[LLM as approver](https://github.com/LUOaini1213/ce5212-llm-coordinator)**: Course project: rules propose, the model only approves. 76% of 180 control steps never needed it.
 
 ### Model evaluation and performance
 
 - **[LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments)**: Five small judges and their juries on 400 answers with known truth. The best single judge, given a reference answer, scores highest, at 93.2%.
 - **[NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder)**: What a driving planner gains from a map, object boxes and a learned speed, on 12,146 scenes.
-- **[fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer)**: FP32-class accuracy from FP16 tensor cores: 2.875× median speedup over the reference on a T4.
-- **[vLLM on cards without tensor cores](https://github.com/LUOaini1213/vllm-sm75-throughput)**: Throughput falls 10.9× between one and two requests on a GTX 1650. Missing tensor cores are the likely cause, not a proven one.
+- **[fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer)**: FP32-class accuracy from FP16 tensor cores: 2.875× median speedup over the reference on a T4, most of it from fused attention.
+- **[vLLM on cards without tensor cores](https://github.com/LUOaini1213/vllm-sm75-throughput)**: In fp16 on a GTX 1650, throughput falls 10.9× between one and two requests. Missing tensor cores are the likely cause, not a proven one.
 - **[Fused LayerNorm in CUDA](https://github.com/LUOaini1213/cuda-fused-layernorm)**: A hand-written kernel against Triton on the same card: slower in all 12 cases.
 - **[RecAgent](https://github.com/LUOaini1213/recagent-techjam2026-track2)**: A model proposes, codes and scores ranking experiments: 0.6015 on test against a 0.5946 baseline.
 
@@ -112,7 +112,7 @@
 
 - **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype of the worst-rated flow that halves modelled task time for one type of user. Not yet tested with users.
 - **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 51 acceptance scenarios and a release plan for a proposed web page that shows which licences and fees apply to a medical device; 29 of the scenarios run automatically against a prototype. Assumed team, no real sprint.
-- **[App review analysis](https://github.com/LUOaini1213/keeta-review-voc)** ([live](https://luoaini1213.github.io/keeta-review-voc/)): 2,572 public reviews from 7 markets. Customer service leads the complaints in 5 of the 6 markets with enough data.
+- **[App review analysis](https://github.com/LUOaini1213/keeta-review-voc)** ([live](https://luoaini1213.github.io/keeta-review-voc/)): 2,572 public reviews from 7 markets, at most the latest 500 each. Customer service leads the complaints in 5 of the 6 markets with enough data.
 - **[Security review of four repositories](https://github.com/LUOaini1213/oss-security-review)**: Six scanners over my own projects, every hit read, fixes pushed to three.
 - **[AI engineering questions in Chinese](https://github.com/LUOaini1213/ai-engineering-interview-questions-company-wise-zh)**: Chinese translation of a public question list (Apache-2.0).
 
@@ -145,11 +145,11 @@
 
 ### Data platforms and analysis
 
-- **[Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask)**: 1.44 million official records reconciled across three engines and served through fixed SQL.
+- **[Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask)**: 1.44 million official records, counted with Hive, checked by a separate Python pass and served from MySQL through fixed SQL.
 - **[Traffic data lakehouse](https://github.com/LUOaini1213/sg-traffic-lakehouse)**: 3.6 million rows with no duplicate key after three forced crashes; two engines give the same tables.
 - **[Transit open-data API](https://github.com/LUOaini1213/sg-transit-cloud-api)**: Serverless and deployed by Terraform, to a local cloud emulator rather than a real account.
 - **[Early warning for course dropouts](https://github.com/LUOaini1213/learning-analytics-oulad)**: 10.7 million learning-platform clicks replayed week by week; in one test intake, 78% of the students flagged first at day 28 were truly at risk, against 41% overall. UK distance learning.
 - **[Jobs and skills](https://github.com/LUOaini1213/sg-jobs-skills-insights)**: 1,977 Singapore job roles linked to occupations, vacancies and wages. A text matcher ranks the official occupation code first for 45% of the 1,248 roles that have one.
 - **[Visitor arrivals forecast](https://github.com/LUOaini1213/sg-visitor-arrivals-forecast)**: Machine learning ties simple baselines 1 to 12 months ahead, and its 80% intervals held only 72.5% of the time after reopening.
 - **[Stress from a wrist sensor](https://github.com/LUOaini1213/wearable-stress-hrv)**: On 15 people in a public dataset, wrist heart rate is 1.6 bpm off a chest ECG on average but usable in only 19% of stress-task windows. Stress detection scores F1 0.87 to 0.94; a rule that only reads the clock gets 0.98, because the calm part always came first.
-- **[LP and MIP from scratch](https://github.com/LUOaini1213/lp-mip-from-scratch)**: My own solver, checked against HiGHS on every instance: how a problem is written matters more than the solver.
+- **[LP and MIP from scratch](https://github.com/LUOaini1213/lp-mip-from-scratch)**: My own solver, checked against HiGHS on every instance. The same fleet problem takes 1 search node written one way and 21 to 31 the other.

@@ -20,7 +20,7 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 
 - Code computes coordinates, container counts and prices. The model does not calculate them.
 - For high-risk work, such as structural or safety documents, nothing is saved until a person types a confirmation.
-- In 128 archived packing runs, every run finishes and the cargo fits in 71; the other 57 go back to a person. The inputs are two small public samples with one piece of each item, not real shipments.
+- In 128 archived packing runs, every run finishes and the cargo fits in 71. In the other 57 at least one piece is wider than the container when laid flat, so they go back to a person. The inputs are two small public samples with one piece of each item, not real shipments.
 
 [Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) (August version, without the packing planner) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md) (in Chinese)
 
@@ -61,7 +61,7 @@ Five small models grade 400 answers with known truth. The best single judge, giv
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/track1"><img src="assets/glass-box.png" alt="Timeline of one agent run with model calls, tool calls and policy checks"></a><br>
 <b><a href="https://github.com/LUOaini1213/track1">Glass Box</a></b><br>
-Every agent run as a timeline, with secrets hidden and traces that survive a crash. Proof of concept on a competition starter.
+Every agent run as a timeline, with known secret patterns masked and trace delivery that resumes after a crash. Proof of concept on a competition starter.
 </td>
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/counterask-webmcp/"><img src="assets/counterask.png" alt="A search for belt answered with a question: what material are you after?"></a><br>
