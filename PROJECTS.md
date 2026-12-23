@@ -1,6 +1,6 @@
 # Longer notes on selected projects
 
-The short version is the [front page](README.md). [All projects](ALL_PROJECTS.md) are listed by field, and [commands and requirements](RUNNABLE_PROJECTS.md) have their own page. Every number here comes from the linked repository's default branch.
+The short version is the [front page](README.md). [All projects](ALL_PROJECTS.md) are listed by field, and [commands and requirements](RUNNABLE_PROJECTS.md) have their own page. Every number here comes from the linked repository's default branch, except CE5001, whose numbers come from its report.
 
 ## [Civil Buddy](https://github.com/LUOaini1213/civil-buddy) — agentic AI workspace for engineering
 
@@ -8,8 +8,8 @@ The short version is the [front page](README.md). [All projects](ALL_PROJECTS.md
 
 A workbench for civil, construction and tender work. One engine is measured: container packing. The other 65 job-post skills are procedures the model drafts against, not engines.
 
-- Coordinates, container counts and prices come from the packing tool; the model never writes them
-- Qualification, bids and disk writes need a typed human confirmation
+- Coordinates, container counts and prices come from the packing tool; the model does not calculate them
+- High-risk posts (structure, geotechnical, safety and others) save nothing until a person types a confirmation
 - [Archived evaluation](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/eval/fanout16x8-2026-09-02/rollup.md): all 128 runs complete (16 cargo variants of 2 public samples × 8 rounds). The cargo fits in 71 of them; the other 57 return `can_fit=False` for a person to revise. This is a stability check on two public instances, not a benchmark on real shipments, and CI runs a 2×1 offline slice
 - Policy engine and failure recovery: refuse with a reason → retry → degrade with an audit trail → stop at the cost limit
 

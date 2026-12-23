@@ -18,11 +18,11 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 <a href="https://github.com/LUOaini1213/civil-buddy"><img src="assets/civil-buddy.png" alt="Civil Buddy output: each row links a tender clause to a figure from the packing plan and to one sentence of the reply; rows it cannot work out are marked for a person" width="100%"></a><br>
 <sub>The one-click demo, on a made-up tender and panel list.</sub>
 
-- Code computes coordinates, container counts and prices. The model never writes them.
-- Qualification, bids and disk writes need a typed confirmation.
+- Code computes coordinates, container counts and prices. The model does not calculate them.
+- For high-risk work, such as structural or safety documents, nothing is saved until a person types a confirmation.
 - In 128 archived packing runs, every run finishes and the cargo fits in 71; the other 57 go back to a person. The inputs come from two public samples, not real shipments.
 
-[Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)
+[Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) (August version, without the packing planner) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md) (in Chinese)
 
 ## Transport and civil engineering · 交通与土木
 
@@ -31,12 +31,12 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/sg-bus-network-monitor/"><img src="assets/bus-network.jpg" alt="Map of Singapore with bus links coloured by scheduled buses per hour"></a><br>
 <b><a href="https://github.com/LUOaini1213/sg-bus-network-monitor">Bus network monitor</a></b> · <a href="https://luoaini1213.github.io/sg-bus-network-monitor/">open live</a><br>
-Shared roads, demand and arrival times. Arrivals are off by 42 seconds close in, and by 104 when the bus is 10 to 20 minutes away.
+Shared roads, demand and arrival times. Predicted arrivals are off by 42 seconds on average when the bus is under 2 minutes away, and by 104 at 10 to 20 minutes.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/bridge-bim"><img src="assets/bridge-bim.jpg" alt="3D model of a curved precast girder bridge"></a><br>
 <b><a href="https://github.com/LUOaini1213/bridge-bim">Curved bridge BIM</a></b><br>
-From road alignment to IFC 4.3: 1,470 elements, an erection schedule and 32 design checks. Teaching-level.
+From road alignment to IFC 4.3: 1,470 elements, an erection schedule and 32 checks. Teaching-level.
 </td>
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/ifcsg-precheck/"><img src="assets/ifc-precheck.png" alt="Report page listing passed checks, errors, warnings and filled values of a building model"></a><br>
@@ -56,7 +56,7 @@ Also: [Bus priority on one arterial](https://github.com/LUOaini1213/sg-bus-prior
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/llm-eval-experiments"><img src="assets/judges.png" alt="Bar chart, answers graded correctly of 400: one judge with a reference answer 93.2%, three judges with it 92.5%, one judge without it 60.0%, three judges without it 57.8%"></a><br>
 <b><a href="https://github.com/LUOaini1213/llm-eval-experiments">LLM judge experiments</a></b><br>
-Five small models grade 400 answers with known truth. One judge that sees a reference answer does best.
+Five small models grade 400 answers with known truth. The best single judge, given a reference answer, scores highest.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/track1"><img src="assets/glass-box.png" alt="Timeline of one agent run with model calls, tool calls and policy checks"></a><br>
@@ -66,7 +66,7 @@ Every agent run as a timeline, with secrets hidden and traces that survive a cra
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/counterask-webmcp/"><img src="assets/counterask.png" alt="A search for belt answered with a question: what material are you after?"></a><br>
 <b><a href="https://github.com/LUOaini1213/counterask-webmcp">Counterask</a></b> · <a href="https://luoaini1213.github.io/counterask-webmcp/">open live</a><br>
-A shop that asks back instead of guessing. The right product is in the top ten for 99.9% of 800 test sentences, up from 79.3%.
+A shop that asks back instead of guessing. Reading the whole sentence put the right product in the top ten for 99.9% of 800 generated sentences, up from 79.3%. The current version scores 99.3% on a new set.
 </td>
 </tr>
 </table>
@@ -81,12 +81,12 @@ Also: [Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs) ([live]
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/sg-logistics-resilience-monitor/"><img src="assets/logistics-stress.png" alt="Daily alert level from 2020 to 2026 with known disruptions marked"></a><br>
 <b><a href="https://github.com/LUOaini1213/sg-logistics-resilience-monitor">Logistics stress monitor</a></b> · <a href="https://luoaini1213.github.io/sg-logistics-resilience-monitor/">open live</a><br>
-17 early signals from public data, back-tested on 8 disruptions: 0.79 false alarms per signal and year.
+17 early signals from public data, back-tested on 8 disruptions: 0.79 false alarms per signal and year. Data to October 2026.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/global-logistics-ops"><img src="assets/slotting.png" alt="Bar chart, warehouse walking saved by better slotting: 49.4% on synthetic orders, 23.0% on real orders"></a><br>
 <b><a href="https://github.com/LUOaini1213/global-logistics-ops">Warehouse and stock policy</a></b><br>
-Better slotting saves 23% of walking on real orders. Synthetic orders promised 49%.
+Better slotting saves 23% of walking on real orders, compared with random placement. Synthetic orders promised 49%.
 </td>
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/manufacturing-planning-agent/"><img src="assets/replanning.png" alt="Replay page: a machine stops, keep the work already done"></a><br>

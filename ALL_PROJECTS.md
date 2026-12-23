@@ -10,14 +10,14 @@
 
 ### Buses, roads and parking
 
-- **[Bus network monitor](https://github.com/LUOaini1213/sg-bus-network-monitor)** ([live](https://luoaini1213.github.io/sg-bus-network-monitor/)): Shared corridors, stop demand and arrival accuracy for Singapore's buses, collected on weekday mornings. Arrival times are off by 42 s when a bus is due within 2 minutes, and by 104 s when it is 10 to 20 minutes away.
-- **[Bus priority on one arterial](https://github.com/LUOaini1213/sg-bus-priority-sumo)**: Longer bus lanes, signal priority and queue jumps in simulation: none made buses measurably faster over 20 seeds. Synthetic demand.
-- **[Four-stage transport model](https://github.com/LUOaini1213/sg-strategic-transport-model)**: A new rail line lifts public-transport share in the west of Singapore by 0.30 points. Road flows are not checked against counts.
+- **[Bus network monitor](https://github.com/LUOaini1213/sg-bus-network-monitor)** ([live](https://luoaini1213.github.io/sg-bus-network-monitor/)): Shared corridors, stop demand and arrival accuracy for Singapore's buses, collected on weekday mornings. Predicted arrivals are off by 42 s on average when a bus is due within 2 minutes, and by 104 s when it is 10 to 20 minutes away. Actual arrivals are inferred from the same feed.
+- **[Bus priority on one arterial](https://github.com/LUOaini1213/sg-bus-priority-sumo)**: Longer bus lanes, signal priority and queue jumps in simulation: none made buses measurably faster over 20 random runs. Synthetic demand.
+- **[Four-stage transport model](https://github.com/LUOaini1213/sg-strategic-transport-model)**: In the model, a new rail line lifts public-transport share in the west of Singapore by 0.30 points, or 0.17 to 1.51 depending on one uncertain setting. Road flows are not checked against counts.
 - **[Traffic impact screening](https://github.com/LUOaini1213/sg-tia-screening)**: Three junctions near a housing site stay at or under 0.89 of capacity once signals are re-optimised. Background traffic is synthetic.
-- **[Night road works in stages](https://github.com/LUOaini1213/sg-road-works-staging)**: Lane-closure plans and their traffic effect: at most 1.4 s more per car at 30% of morning demand.
-- **[Traffic signal controller](https://github.com/LUOaini1213/traffic-signal-controller)**: Written in C++20 with a separate safety layer; 16% less delay than a fixed plan at low demand, 30% more at saturation.
-- **[Ramp-metering test bench](https://github.com/LUOaini1213/sim-eval-agent)**: Runs controllers in SUMO, traces each failure to its cause and re-checks the limits over 20 seeds.
-- **[Expressway weaving section](https://github.com/LUOaini1213/ce5203-aye-weaving)**: Course project: video counts, simulation and ramp metering. With entry delay counted, no strategy beats doing nothing in every seed.
+- **[Night road works in stages](https://github.com/LUOaini1213/sg-road-works-staging)**: Lane-closure plans for an invented scheme and their simulated traffic effect: at most 1.4 s more per car, if night demand is 30% of the morning peak.
+- **[Traffic signal controller](https://github.com/LUOaini1213/traffic-signal-controller)**: Written in C++20 with a separate safety layer. In simulation, 16% less delay than a fixed plan at low demand, 30% more at saturation.
+- **[Ramp-metering test bench](https://github.com/LUOaini1213/sim-eval-agent)**: Runs controllers in SUMO, traces each failure to its cause and re-checks the limits over 20 random runs.
+- **[Expressway weaving section](https://github.com/LUOaini1213/ce5203-aye-weaving)**: Course project: video counts, simulation and ramp metering. With entry delay counted, no strategy beats doing nothing in every run.
 - **[Campus shuttle routing](https://github.com/LUOaini1213/campus-bus-routing)**: Time-dependent shortest paths; four solvers agree on 600 of 600 queries. Synthetic network.
 - **[Bus fleet audit](https://github.com/LUOaini1213/sg-bus-fleet-audit)**: Asset and maintenance records of a synthetic 607-bus fleet: 77 of 85 planted errors found, with 59 false alarms.
 - **[Autonomous shuttle routes](https://github.com/LUOaini1213/sg-av-route-readiness)** ([live](https://luoaini1213.github.io/sg-av-route-readiness/)): Desk assessment of three announced routes, down to a 459-row risk register. Public data only.
@@ -30,10 +30,10 @@
 - **[Metro alignment from open maps](https://github.com/LUOaini1213/sg-rail-alignment-check)**: A 10 km line rebuilt from OpenStreetMap; 4 of 7 main curves fit a radius of 342 to 349 m. Transition lengths cannot be recovered.
 - **[Tunnel settlement screening](https://github.com/LUOaini1213/sg-tunnel-settlement-assessment)**: 13 invented buildings above a synthetic twin tunnel; 7 need a closer look. A student study, not a design.
 - **[Land along a rail corridor](https://github.com/LUOaini1213/sg-rail-corridor-land-screening)**: A fictional link touches 33 to 43 land lots per variant, and the ranking depends on how buildings are counted.
-- **[Rail delay claim audit](https://github.com/LUOaini1213/sg-rail-delay-claims-audit)**: A synthetic claim rechecked from raw logs: 27 of 33 planted errors found, and a 13% overpayment.
+- **[Rail delay claim audit](https://github.com/LUOaini1213/sg-rail-delay-claims-audit)**: A synthetic claim rechecked from raw logs: 27 of 33 planted errors found, and the payment falls by 13%.
 - **[Station compliance register](https://github.com/LUOaini1213/sg-rail-station-compliance-register)**: 58 legal and code obligations of a generic station turned into 381 dated tasks; 16 entries are still unverified.
 - **[Rail operator contracts](https://github.com/LUOaini1213/sg-rail-commercial-arrangements)**: Who carries the risk in four contract types: the chance of a loss is 24% under net cost and 3% under a service fee. Placeholder terms.
-- **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms on one train: one method flags all four failures but raises 5.9 false alarms a week; a simple rule flags three at 0.9.
+- **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms on one train: one method flags all four failures, before or during them, but raises 5.9 false alarms a week; a simple rule flags three at 0.9.
 
 ### BIM, bridges and façades
 
@@ -60,7 +60,7 @@
 - **[Storm drain design](https://github.com/LUOaini1213/sg-drainage-swmm)**: The rational method checked in a storm-water model: peaks come out 1.25 to 1.36 times higher with 5-minute rain. Synthetic catchment.
 - **[Sewer network for a new town](https://github.com/LUOaini1213/sg-sewerage-planning)**: 21.8 km of gravity sewer, sized and costed at S$164 million. The layout is synthetic.
 - **[Water loss and leak detection](https://github.com/LUOaini1213/water-leak-detection)**: On a public benchmark, detection is only modestly better than raising blind alarms.
-- **[Rooftop solar on bus interchanges](https://github.com/LUOaini1213/sg-rooftop-solar-assessment)**: Desk estimate for eight roofs: 8.3 MWp and 11.5 GWh a year. The usable roof share is assumed.
+- **[Rooftop solar on bus depots and interchanges](https://github.com/LUOaini1213/sg-rooftop-solar-assessment)**: Desk estimate for eight roofs: 8.3 MWp and 11.5 GWh a year. The usable roof share is assumed.
 - **[Air-quality data checks](https://github.com/LUOaini1213/sg-env-monitoring-qa)**: 997 live PM2.5 readings were later revised by 10 µg/m³ or more, and no detector reliably beat simple rules.
 
 ### Vehicle safety and driver assistance
@@ -81,32 +81,32 @@
 
 ### Assistants and agents
 
-- **[Civil Buddy](https://github.com/LUOaini1213/civil-buddy)**: AI workbench for civil, construction and tender work. Code computes coordinates and container counts; a person confirms.
+- **[Civil Buddy](https://github.com/LUOaini1213/civil-buddy)**: AI workbench for civil, construction and tender work. Code computes coordinates and container counts; a person confirms high-risk work.
 - **[Civil Buddy for façade contractors](https://github.com/LUOaini1213/civil-buddy-sme)**: Links each logistics clause of a tender to the packing plan. Team entry, 3rd in the SME category of the NUS-ISS Show Me Your Agents Hackathon 2026.
-- **[Counterask](https://github.com/LUOaini1213/counterask-webmcp)** ([live](https://luoaini1213.github.io/counterask-webmcp/)): A shop whose search tool asks back when the answer would be a guess. Hit rate 0.793 to 0.999 on the same 800 sentences.
+- **[Counterask](https://github.com/LUOaini1213/counterask-webmcp)** ([live](https://luoaini1213.github.io/counterask-webmcp/)): A shop whose search tool asks back when the answer would be a guess. Reading the whole sentence raised the top-ten hit rate from 0.793 to 0.999 on 800 generated sentences; the current version scores 0.993 on a new set.
 - **[Glass Box](https://github.com/LUOaini1213/track1)**: Every agent run as a timeline, with secrets redacted and traces delivered even after a crash. Proof of concept.
 - **[Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant)**: Cited answers, digests and tool calls a person confirms, over a public mailing list. The best local model passes 61 of 74 tasks.
 - **[Ask the bus map](https://github.com/LUOaini1213/sg-transit-geo-assistant)**: Plain-English questions become checked, read-only SQL and a map layer. Best local model: 22 of 26 test questions.
 - **[Ask the zoning plan](https://github.com/LUOaini1213/sg-masterplan-assistant)**: Zoning questions become a query, a table and a map; 14 of 20 right on a blind first run. Two planning areas.
-- **[Building-code search](https://github.com/LUOaini1213/fm-knowledge-assistant)**: Finds the right clause first for 36 of 40 questions. The guard withheld every generated answer.
+- **[Building-code search](https://github.com/LUOaini1213/fm-knowledge-assistant)**: Finds the right clause first for 36 of 40 questions. Its answer check withheld every generated answer, so it works as a search tool.
 - **[EDA Copilot](https://github.com/LUOaini1213/eda-copilot)**: Answers chip-design flow questions with file and line, or stops and says why; 14 of 20 on questions kept out of tuning.
-- **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 sessions, with no model calls.
+- **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 test sessions than without its extra questions, for slightly longer dialogues. No model calls.
 - **[LLM as approver](https://github.com/LUOaini1213/ce5212-llm-coordinator)**: Course project: rules propose, the model only approves. 76% of 180 control steps never needed it.
 
 ### Model evaluation and performance
 
-- **[LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments)**: Five small judges and their juries on 400 answers with known truth. A single judge that sees a reference answer does best, at 93.2%.
+- **[LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments)**: Five small judges and their juries on 400 answers with known truth. The best single judge, given a reference answer, scores highest, at 93.2%.
 - **[NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder)**: What a driving planner gains from a map, object boxes and a learned speed, on 12,146 scenes.
 - **[fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer)**: FP32-class accuracy from FP16 tensor cores: 2.875× median speedup over the reference on a T4.
-- **[vLLM on cards without tensor cores](https://github.com/LUOaini1213/vllm-sm75-throughput)**: Why throughput falls 10.9× between one and two requests on a GTX 1650.
+- **[vLLM on cards without tensor cores](https://github.com/LUOaini1213/vllm-sm75-throughput)**: Throughput falls 10.9× between one and two requests on a GTX 1650. Missing tensor cores are the likely cause, not a proven one.
 - **[Fused LayerNorm in CUDA](https://github.com/LUOaini1213/cuda-fused-layernorm)**: A hand-written kernel against Triton on the same card: slower in all 12 cases.
 - **[RecAgent](https://github.com/LUOaini1213/recagent-techjam2026-track2)**: A model proposes, codes and scores ranking experiments: 0.6015 on test against a 0.5946 baseline.
 
 ### Vision
 
 - **[Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs)** ([live](https://luoaini1213.github.io/driving-3dgs/)): Eight seconds of road video rebuilt as a scene you can move through in the browser.
-- **[Traffic camera analytics](https://github.com/LUOaini1213/sg-traffic-camera-analytics)**: Fine-tuning lifts mAP50 from 0.413 to 0.539 on cameras the detector never saw. The test set is 65 frames.
-- **[RepostGuard](https://github.com/LUOaini1213/tiktok-techjam-2026-track5)**: Spots AI-generated images after compression, crops and noise: AUC 0.904 on the latest sealed test, 0.820 on an unseen generator.
+- **[Traffic camera analytics](https://github.com/LUOaini1213/sg-traffic-camera-analytics)**: Fine-tuning lifts mAP50 from 0.413 to 0.539 on cameras the detector never saw, but a second training run reached only 0.477. The test set is 65 frames.
+- **[RepostGuard](https://github.com/LUOaini1213/tiktok-techjam-2026-track5)**: Spots AI-generated images after compression, crops and noise: AUC 0.904 on the latest sealed test, 0.820 on an unseen generator. It sends 87% of views to a person.
 
 ### Product, service design and security
 
@@ -123,8 +123,8 @@
 ### Logistics and trade
 
 - **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 public early signals for Singapore's logistics sector, back-tested on 8 disruptions with 0.79 false alarms per signal and year.
-- **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: Exact solver against a search heuristic on the 56 Solomon instances, then simulated delivery days with vans and drones.
-- **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
+- **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: A search heuristic on the 56 Solomon benchmark problems, checked against an exact solver on small cuts of them, then simulated drone delivery days.
+- **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum, 14 to 48% cheaper than first come, first served.
 - **[Shipping schedule assistant](https://github.com/LUOaini1213/shipping-schedule-assistant)**: Answers with a citation or refuses; 10 of 18 unseen answerable questions exactly right. Invented schedule.
 - **[Cross-border quotation kit](https://github.com/LUOaini1213/cross-border-solution-kit)**: A shipment request becomes costed route options and a quotation. Freight rates are illustrative.
@@ -135,11 +135,11 @@
 ### Factories and batteries
 
 - **[Replanning after a machine stops](https://github.com/LUOaini1213/manufacturing-planning-agent)** ([live](https://luoaini1213.github.io/manufacturing-planning-agent/)): Compare plans from one snapshot, keep finished work, confirm, continue. Small synthetic example, no language model.
-- **[Fab capacity, four ways](https://github.com/LUOaini1213/fab-capacity-planner)**: People, not machines, limit a five-machine teaching fab: 60.9 lots a week, not 92.0.
+- **[Fab capacity, four ways](https://github.com/LUOaini1213/fab-capacity-planner)**: People, not machines, limit a simulated five-machine teaching fab: 60.9 lots started a week, against 88.2 if staff were unlimited.
 - **[Fab process control](https://github.com/LUOaini1213/fab-process-control)**: On real sensor data, unsupervised alarms rank failures no better than chance. Control and experiments run on a simulator.
-- **[Cleanroom and chiller plant](https://github.com/LUOaini1213/fab-facilities-hvac)**: Cooling calculations and chiller fault detection; false alarms jump when the test months come from another season.
+- **[Cleanroom and chiller plant](https://github.com/LUOaini1213/fab-facilities-hvac)**: Cooling calculations, and fault detection on a simulated chiller plant; false alarms jump when the test months come from another season.
 - **[Tool hookup planner](https://github.com/LUOaini1213/tool-hookup-planner)**: 52 utility connections routed in 3D through a synthetic sub-fab without a clash, then costed and scheduled.
-- **[Lot tracing and defects](https://github.com/LUOaini1213/mini-mes-quality)**: Both planted causes found in 80% of 20 seeds. Real circuit-board images, synthetic factory records.
+- **[Lot tracing and defects](https://github.com/LUOaini1213/mini-mes-quality)**: Both planted causes found in 80% of 20 random runs. Real circuit-board images, synthetic factory records.
 - **[Battery life prediction](https://github.com/LUOaini1213/battery-early-warning)**: From early cycles of 124 public cells: an error of 92 cycles, against 91 in the paper.
 - **[Battery alerts in real time](https://github.com/LUOaini1213/battery-stream-alerts)**: Kafka, Flink and ClickHouse; the alerts are identical after a forced crash. Four lab cells replayed.
 
@@ -148,7 +148,7 @@
 - **[Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask)**: 1.44 million official records reconciled across three engines and served through fixed SQL.
 - **[Traffic data lakehouse](https://github.com/LUOaini1213/sg-traffic-lakehouse)**: 3.6 million rows with no duplicate key after three forced crashes; two engines give the same tables.
 - **[Transit open-data API](https://github.com/LUOaini1213/sg-transit-cloud-api)**: Serverless and deployed by Terraform, to a local cloud emulator rather than a real account.
-- **[Early warning for course dropouts](https://github.com/LUOaini1213/learning-analytics-oulad)**: 10.7 million learning-platform clicks replayed week by week; the day-28 model reaches PR-AUC 0.60. UK distance learning.
+- **[Early warning for course dropouts](https://github.com/LUOaini1213/learning-analytics-oulad)**: 10.7 million learning-platform clicks replayed week by week; in one test intake, 78% of the students flagged first at day 28 were truly at risk, against 41% overall. UK distance learning.
 - **[Jobs and skills](https://github.com/LUOaini1213/sg-jobs-skills-insights)**: 1,977 job roles linked to occupations, vacancies and wages; the official code ranks first for 45% of coded roles.
 - **[Visitor arrivals forecast](https://github.com/LUOaini1213/sg-visitor-arrivals-forecast)**: Machine learning ties simple baselines 1 to 12 months ahead, and its 80% intervals held only 72.5% of the time after reopening.
 - **[Stress from a wrist sensor](https://github.com/LUOaini1213/wearable-stress-hrv)**: 15 public subjects: F1 0.87 for a new person and 0.94 after five minutes of personal calibration, but 0.37 in the worst case.
