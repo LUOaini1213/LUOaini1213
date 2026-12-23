@@ -60,7 +60,7 @@ frame rate or memory usage. Every case retains its input and interpretation limi
   contains the independent teammate rewrite and branch history.
 - This profile and the [personal site](https://luoaini1213.github.io/) provide the
   navigation and [seven-role CV library](https://luoaini1213.github.io/resumes/).
-  Private course, job-application and backup repositories are not public demo dependencies.
+  Nothing here depends on a private repository.
 
 A green CPU test job does not mean that a full GPU experiment or a live model call ran.
 Each repository's Actions history gives the exact commit and scope.

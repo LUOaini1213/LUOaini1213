@@ -1,31 +1,106 @@
 # Wenjie Luo · 罗文杰
 
-Agentic AI product and evaluation, from a transport-engineering background.
-NUS MSc Civil Engineering (Transport), graduating Jan 2027 · Singapore.
+**An engineer who knows civil and transport work and builds AI tools.**<br>
+懂土木交通、会做 AI 工具的工程师。
 
-Hard numbers stay in deterministic tools. The model only drafts. High-risk actions need a person. Whether the model was put in the right place is judged on a closed loop, not on the loss.
+NUS MSc in Civil Engineering (Transport), graduating January 2027 · Singapore
 
-[Site](https://luoaini1213.github.io) · [English](https://luoaini1213.github.io/en.html) · [CVs](https://luoaini1213.github.io/resumes/) · e1576499@u.nus.edu · wenjiluo7@gmail.com
+In my tools, code computes the numbers, a model drafts or routes, and a person approves what matters. Then I measure whether that works.
 
-Dated write-ups: [PROJECTS.md](PROJECTS.md) · commands and dependencies: [RUNNABLE_PROJECTS.md](RUNNABLE_PROJECTS.md)
+[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · [CVs](https://luoaini1213.github.io/resumes/) · **[All 99 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
 
-[Three engineering cases](https://luoaini1213.github.io/cases/en.html): manufacturing outage → comparison → confirmed continuation, IFC type/unit → enrichment → independent readback, and driving-scene reconstruction → browser exploration. Each case links its demonstration, implementation and limits. [中文版](https://luoaini1213.github.io/cases/).
+## Civil Buddy
 
-## Selected
+An AI workbench for civil, construction and tender work. Give it a tender and a panel list: it reads the logistics clauses, plans the containers, and ties each sentence of the reply to a clause and a number from the plan. What it cannot work out goes to a person.
 
-| Project | What to inspect | Demo or evidence |
-|---|---|---|
-| [Glass Box / Track 1](https://github.com/LUOaini1213/track1) | Agent span waterfalls, redaction and durable OTLP delivery with explicit failure states. Official starter plus my observability layer; single-user PoC. | [No-key replay demo](https://github.com/LUOaini1213/track1#try-the-trace-ui-without-an-api-key) · [Recovery and overhead record](https://github.com/LUOaini1213/track1/blob/main/docs/OTLP_DELIVERY.md) |
-| [fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer) | FP32-class accuracy from FP16 tensor cores: 2.875× median speedup over the unchanged competition reference on a T4, with 117/117 accuracy checks passing. | [Measured results and limits](https://github.com/LUOaini1213/fp16x3-transformer#what-the-measurements-support) · [Run and audit](RUNNABLE_PROJECTS.md#recompute-recorded-research-results) |
-| [LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments) | Five small judges and their juries on 400 answers whose correctness is known, tested by a plan fixed in advance, with intervals that resample whole questions. | [Results at a glance](https://github.com/LUOaini1213/llm-eval-experiments#results-at-a-glance) |
-| [Manufacturing Planning Agent](https://github.com/LUOaini1213/manufacturing-planning-agent) | Compare from one snapshot, preserve completed work and WIP, then explicitly confirm before advancing. HiGHS solves; SimPy executes. Synthetic example, no factory dispatch. | [Recorded public replay](https://luoaini1213.github.io/manufacturing-planning-agent/) · [Case and actual local solver](https://luoaini1213.github.io/cases/manufacturing.html) |
-| [NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder) | What a planner gains from a map, ground-truth boxes and a learned speed profile on the full 12,146-scene split, with intervals that resample whole driving sessions. | [Results and reproduction](https://github.com/LUOaini1213/navsim-ability-ladder#readme) |
-| [Counterask](https://github.com/LUOaini1213/counterask-webmcp) | WebMCP tools ask for missing information instead of guessing. Browser interaction needs WebMCP support. | [Live store](https://luoaini1213.github.io/counterask-webmcp/) · [Run locally](RUNNABLE_PROJECTS.md#try-locally) |
+**3rd place, SME category, NUS-ISS Show Me Your Agents Hackathon 2026.** A team award for the [façade-contractor version](https://github.com/LUOaini1213/civil-buddy-sme), built by Team Mintang, which I led.
 
-More engineering work: [Civil Buddy](https://github.com/LUOaini1213/civil-buddy) · [vLLM sm_75 throughput](https://github.com/LUOaini1213/vllm-sm75-throughput) · [EDA Copilot](https://github.com/LUOaini1213/eda-copilot) · [CE5203 AYE weaving](https://github.com/LUOaini1213/ce5203-aye-weaving).
+<a href="https://github.com/LUOaini1213/civil-buddy"><img src="assets/civil-buddy.png" alt="Civil Buddy output: each row links a tender clause to a figure from the packing plan and to one sentence of the reply; rows it cannot work out are marked for a person" width="100%"></a><br>
+<sub>The one-click demo, on a made-up tender and panel list.</sub>
 
-[Choose a role and open matching project evidence](https://luoaini1213.github.io/resumes/) · [All project notes](PROJECTS.md).
+- Code computes coordinates, container counts and prices. The model never writes them.
+- Qualification, bids and disk writes need a typed confirmation.
+- In 128 archived packing runs, every run finishes and the cargo fits in 71; the other 57 go back to a person. The inputs come from two public samples, not real shipments.
 
-## Stack
+[Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)
 
-Python · PyTorch · CUDA / Triton · vLLM · FastAPI · TypeScript · Rust · SUMO · WebMCP
+## Transport and civil engineering · 交通与土木
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://luoaini1213.github.io/sg-bus-network-monitor/"><img src="assets/bus-network.jpg" alt="Map of Singapore with bus links coloured by scheduled buses per hour"></a><br>
+<b><a href="https://github.com/LUOaini1213/sg-bus-network-monitor">Bus network monitor</a></b> · <a href="https://luoaini1213.github.io/sg-bus-network-monitor/">open live</a><br>
+Shared roads, demand and arrival times. Arrivals are off by 42 seconds close in, and by 104 when the bus is 10 to 20 minutes away.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/LUOaini1213/bridge-bim"><img src="assets/bridge-bim.jpg" alt="3D model of a curved precast girder bridge"></a><br>
+<b><a href="https://github.com/LUOaini1213/bridge-bim">Curved bridge BIM</a></b><br>
+From road alignment to IFC 4.3: 1,470 elements, an erection schedule and 32 design checks. Teaching-level.
+</td>
+<td width="33%" valign="top">
+<a href="https://luoaini1213.github.io/ifcsg-precheck/"><img src="assets/ifc-precheck.png" alt="Report page listing passed checks, errors, warnings and filled values of a building model"></a><br>
+<b><a href="https://github.com/LUOaini1213/ifcsg-precheck">IFC pre-check</a></b> · <a href="https://luoaini1213.github.io/ifcsg-precheck/">open live</a><br>
+Checks a building model before submission in Singapore and fills in what the model already implies.
+</td>
+</tr>
+</table>
+
+Also: [Bus priority on one arterial](https://github.com/LUOaini1213/sg-bus-priority-sumo) · [Tunnel settlement screening](https://github.com/LUOaini1213/sg-tunnel-settlement-assessment) · [Coastal flood map](https://github.com/LUOaini1213/sg-coastal-inundation) ([live](https://luoaini1213.github.io/sg-coastal-inundation/)) · [Night road works in stages](https://github.com/LUOaini1213/sg-road-works-staging) · [Highway assist tests](https://github.com/LUOaini1213/r171-dcas-highway-assist)<br>
+**[All 49 in transport and civil engineering →](ALL_PROJECTS.md#transport)**
+
+## AI and product · AI 与产品
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/LUOaini1213/llm-eval-experiments"><img src="assets/judges.png" alt="Bar chart, answers graded correctly of 400: one judge with a reference answer 93.2%, three judges with it 92.5%, one judge without it 60.0%, three judges without it 57.8%"></a><br>
+<b><a href="https://github.com/LUOaini1213/llm-eval-experiments">LLM judge experiments</a></b><br>
+Five small models grade 400 answers with known truth. One judge that sees a reference answer does best.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/LUOaini1213/track1"><img src="assets/glass-box.png" alt="Timeline of one agent run with model calls, tool calls and policy checks"></a><br>
+<b><a href="https://github.com/LUOaini1213/track1">Glass Box</a></b><br>
+Every agent run as a timeline, with secrets hidden and traces that survive a crash. Proof of concept on a competition starter.
+</td>
+<td width="33%" valign="top">
+<a href="https://luoaini1213.github.io/counterask-webmcp/"><img src="assets/counterask.png" alt="A search for belt answered with a question: what material are you after?"></a><br>
+<b><a href="https://github.com/LUOaini1213/counterask-webmcp">Counterask</a></b> · <a href="https://luoaini1213.github.io/counterask-webmcp/">open live</a><br>
+A shop that asks back instead of guessing. The right product is in the top ten for 99.9% of 800 test sentences, up from 79.3%.
+</td>
+</tr>
+</table>
+
+Also: [Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs) ([live](https://luoaini1213.github.io/driving-3dgs/)) · [fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer) · [NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder) · [Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant) · [Ask the bus map](https://github.com/LUOaini1213/sg-transit-geo-assistant)<br>
+**[All 25 in AI and product →](ALL_PROJECTS.md#ai)**
+
+## Data and logistics · 数据与物流
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://luoaini1213.github.io/sg-logistics-resilience-monitor/"><img src="assets/logistics-stress.png" alt="Daily alert level from 2020 to 2026 with known disruptions marked"></a><br>
+<b><a href="https://github.com/LUOaini1213/sg-logistics-resilience-monitor">Logistics stress monitor</a></b> · <a href="https://luoaini1213.github.io/sg-logistics-resilience-monitor/">open live</a><br>
+17 early signals from public data, back-tested on 8 disruptions: 0.79 false alarms per signal and year.
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/LUOaini1213/global-logistics-ops"><img src="assets/slotting.png" alt="Bar chart, warehouse walking saved by better slotting: 49.4% on synthetic orders, 23.0% on real orders"></a><br>
+<b><a href="https://github.com/LUOaini1213/global-logistics-ops">Warehouse and stock policy</a></b><br>
+Better slotting saves 23% of walking on real orders. Synthetic orders promised 49%.
+</td>
+<td width="33%" valign="top">
+<a href="https://luoaini1213.github.io/manufacturing-planning-agent/"><img src="assets/replanning.png" alt="Replay page: a machine stops, keep the work already done"></a><br>
+<b><a href="https://github.com/LUOaini1213/manufacturing-planning-agent">Replanning after a machine stops</a></b> · <a href="https://luoaini1213.github.io/manufacturing-planning-agent/">open live</a><br>
+Freeze finished work, compare plans, confirm. A solver plans and a simulation replays it. Small synthetic example.
+</td>
+</tr>
+</table>
+
+Also: [Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask) · [Traffic data lakehouse](https://github.com/LUOaini1213/sg-traffic-lakehouse) · [Delivery routing](https://github.com/LUOaini1213/delivery-vrptw) · [Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling) · [Battery life prediction](https://github.com/LUOaini1213/battery-early-warning)<br>
+**[All 25 in data and logistics →](ALL_PROJECTS.md#data)**
+
+## More
+
+[Three worked cases](https://luoaini1213.github.io/cases/en.html) · [Longer notes on selected projects](PROJECTS.md) · [How to run them](RUNNABLE_PROJECTS.md)
+
+Python · SQL · TypeScript · Rust · C++ · PyTorch · FastAPI · DuckDB · SUMO · IFC and Rhino · Power BI
