@@ -90,7 +90,7 @@
 - **[Ask the zoning plan](https://github.com/LUOaini1213/sg-masterplan-assistant)**: Zoning questions become a query, a table and a map; 14 of 20 right on a blind first run. Two planning areas.
 - **[Building-code search](https://github.com/LUOaini1213/fm-knowledge-assistant)**: Finds the right clause first for 36 of 40 questions. Its answer check withheld every generated answer, so it works as a search tool.
 - **[EDA Copilot](https://github.com/LUOaini1213/eda-copilot)**: Answers chip-design flow questions with the source passage, or stops and says why; 14 of 20 on questions kept out of tuning. No language model.
-- **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 simulated sessions than without its extra questions, for slightly longer dialogues. No model calls.
+- **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 simulated sessions than without its extra questions, for slightly longer dialogues. No LLM calls.
 - **[LLM as approver](https://github.com/LUOaini1213/ce5212-llm-coordinator)**: Course project: rules propose, the model only approves. 76% of 180 control steps never needed it.
 
 ### Model evaluation and performance
@@ -145,7 +145,7 @@
 
 ### Data platforms and analysis
 
-- **[Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask)**: 1.44 million official records, counted with Hive, checked by a separate Python pass and served from MySQL through fixed SQL.
+- **[Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask)**: 1.44 million official records, counted with Hive. A separate Python pass checks the counts, and MySQL serves them through fixed SQL.
 - **[Traffic data lakehouse](https://github.com/LUOaini1213/sg-traffic-lakehouse)**: 3.6 million rows with no duplicate key after three forced crashes; two engines give the same tables.
 - **[Transit open-data API](https://github.com/LUOaini1213/sg-transit-cloud-api)**: Serverless and deployed by Terraform, to a local cloud emulator rather than a real account.
 - **[Early warning for course dropouts](https://github.com/LUOaini1213/learning-analytics-oulad)**: 10.7 million learning-platform clicks replayed week by week; in one test intake, 78% of the students flagged first at day 28 were truly at risk, against 41% overall. UK distance learning.

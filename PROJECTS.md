@@ -6,7 +6,7 @@ The short version is the [front page](README.md). [All projects](ALL_PROJECTS.md
 
 `NL → agent routing → deterministic tools → HITL → evaluation`
 
-A workbench for civil, construction and tender work. One engine is measured: container packing. The other 65 job-post skills are procedures the model drafts against, not engines.
+A workbench for civil, construction and tender work. One engine is measured: container packing. The other 65 job-post skills are written procedures, not engines: a program fills in the draft, and the model only routes and explains.
 
 - Coordinates, container counts and prices come from the packing tool; the model does not calculate them
 - High-risk posts (structure, geotechnical, safety and others) save nothing until a person types a confirmation
@@ -19,17 +19,17 @@ A workbench for civil, construction and tender work. One engine is measured: con
 
 ## Transport and civil engineering
 
-### [CE5001 — flood-resilient bus network](https://luoaini1213.github.io/#proj-ce5001) — evaluation / research
+### [CE5001 — flooded multimodal networks](https://luoaini1213.github.io/#proj-ce5001) — evaluation / research
 
-200 simulation runs on two flooded Singapore districts (DEM + SUMO): five policies, from no rerouting to a cloud model, under 8 conditions with the same 5 seeds. At Marina, with a 2.5 m flood level and no in-car navigation, a simple rule cut resilience loss (RTA) by **62.2%** versus no rerouting. That is the best of the 8 conditions; the others range from 31% lower to 22% higher, and the two model policies cut it by at most 11.5%. Navigation rerouting alone cuts it by 57–77%. The report opens with a corrigendum on these archived runs. [Report PDF](https://luoaini1213.github.io/files/CE5001_report.pdf)
+200 simulation runs on two flooded Singapore districts (DEM + SUMO): five policies, from no rerouting to a cloud model, under 8 conditions with the same 5 seeds. At Marina, with a 2.5 m flood level and no in-car navigation, a simple rule cut resilience loss (RTA) by **62.2%** versus no rerouting. That is the best of the 8 conditions; the others range from 31% lower to 22% higher, and the two model policies cut it by at most 11.5%. Navigation rerouting alone cuts it by 57–77%. These runs had a unit error in the reroute trigger; see the corrigendum at the front of the report. [Report PDF](https://luoaini1213.github.io/files/CE5001_report.pdf)
 
 ### [CE5203 — AYE weaving section](https://github.com/LUOaini1213/ce5203-aye-weaving) (group project)
 
-YOLOv11 counts at four points and a SUMO model with ramp metering and variable speed limits, rerun over six seeds. Ramp metering cuts time loss on the modelled road by 48–55% at peak; once the delay of vehicles held before entry is added, it is worse than doing nothing in 11 of 12 runs, and no other strategy is better in every seed. The 22.7% cut in the original course report does not reproduce
+YOLOv11 counts at four points and a SUMO model with ramp metering and variable speed limits, rerun over six seeds. Ramp metering cuts time loss on the modelled road by 48–55% at peak; once the delay of vehicles held before entry is added, it is worse than doing nothing in 5 of 6 peak runs and all 6 off-peak runs, and no other strategy is better in every seed. The 22.7% cut in the original course report does not reproduce
 
 ### [campus-bus-routing](https://github.com/LUOaini1213/campus-bus-routing) — time-dependent shortest paths, checked four ways
 
-Routing for a campus shuttle on a synthetic 23-node / 58-edge network. Heap Dijkstra, A\*, a pruned search and brute force each match the reference on **600 of 600** queries. A heap shows no advantage at 23 nodes, so it was compared with a linear scan on generated grids: about **1.5× as fast at 100 nodes and 17× at 4,900**. HTTP p99 is 0.564 ms for one client, 25.6 ms for 16 keep-alive clients and 18.2 ms for 16 fresh connections, after a half-second tail was traced to a listen backlog of 5. **A September 2026 rebuild, not the 2024 original**: the source traces were never archived, the network and speed history are synthetic, and the repo does not reproduce the figures once quoted from that work.
+Routing for a campus shuttle on a synthetic 23-node / 58-edge network. Heap Dijkstra, A\*, a pruned search and brute force each match the reference on **600 of 600** queries. A heap shows no advantage at 23 nodes, so it was compared with a linear scan on generated grids: about **1.6× as fast at 100 nodes and 17× at 4,900**. HTTP p99 is 0.564 ms for one client, 25.6 ms for 16 keep-alive clients and 18.2 ms for 16 fresh connections, after a half-second tail was traced to a listen backlog of 5. **A September 2026 rebuild, not the 2024 original**: the source traces were never archived, the network and speed history are synthetic, and the repo does not reproduce the figures once quoted from that work.
 
 ## AI and product
 
@@ -39,7 +39,7 @@ An A/B test fixed in advance: five local 3–4B judges and their juries on 400 a
 
 ### [NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder) — what caps planning scores
 
-Planners that see different inputs, scored on the full NAVSIM `navtest` split: 12,146 scenes from 44 driving sessions, one set of scoring data, learned models trained on 98,318 navtrain scenes, three seeds per input set. The score, PDMS, runs from 0 to 1. Brackets are 95% intervals from resampling whole driving sessions.
+Planners that see different inputs, scored on the full NAVSIM `navtest` split: 12,146 scenes from 44 driving sessions, one set of scoring data, learned models trained on about 98,000 navtrain scenes, three seeds per input set. The score, PDMS, runs from 0 to 1. Brackets are 95% intervals from resampling whole driving sessions.
 
 - The hand-written kinematic rule scores 0.489. Adding the map centerline gains +0.296 [+0.233, +0.356]; adding ground-truth boxes with a brake gains +0.040 [+0.028, +0.051]. Information and control law change together there, so the ratio is not a causal value of map against objects
 - Once a small learned planner has the map, adding the ground-truth boxes of the eight nearest objects lowers its score by 0.041 [0.016, 0.067], while the open-loop loss barely moves (0.290 → 0.295). Two Singapore sessions carry 54% of that penalty
@@ -76,7 +76,7 @@ Rules propose, the model only says yes or no. In the logged run 137 of 180 check
 - [Track 1 · Glass Box](https://github.com/LUOaini1213/track1): every agent run is drawn as a timeline, the configured key and key-shaped strings are masked before records are stored, and finished traces go to an OTLP collector through a durable outbox. Built on the official starter. Against a local test receiver, delivery resumes after HTTP 503, a timeout and a killed process; the outbox raises the p95 cost of persisting 100 spans from 2.1 to 12.1 ms. Single-user proof of concept. [Recovery and overhead record](https://github.com/LUOaini1213/track1/blob/main/docs/OTLP_DELIVERY.md)
 - [Track 2 · RecAgent](https://github.com/LUOaini1213/recagent-techjam2026-track2): Claude proposes each hypothesis, writes the code and reads the official evaluator's scores over 23 iterations. Test 0.6015 against the organisers' FM baseline at 0.5946
 - [Track 3 · fp16x3](https://github.com/LUOaini1213/fp16x3-transformer): see GPU & systems above
-- [Track 4 · ByteSize](https://github.com/LUOaini1213/track4): three hand-set rules decide whether the shopping agent asks or recommends. On 800 simulated sessions they turn 612 rank-1 recommendations into 672 with no loss in hit rate, for slightly longer dialogues (2.71 → 2.90 turns). No model calls
+- [Track 4 · ByteSize](https://github.com/LUOaini1213/track4): three hand-set rules decide whether the shopping agent asks or recommends. On 800 simulated sessions they turn 612 rank-1 recommendations into 672 with no loss in hit rate, for slightly longer dialogues (2.71 → 2.90 turns). No LLM calls
 
 ## Data and logistics
 
