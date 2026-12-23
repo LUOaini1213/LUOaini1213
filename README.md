@@ -66,7 +66,7 @@ Every agent run as a timeline, with secrets hidden and traces that survive a cra
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/counterask-webmcp/"><img src="assets/counterask.png" alt="A search for belt answered with a question: what material are you after?"></a><br>
 <b><a href="https://github.com/LUOaini1213/counterask-webmcp">Counterask</a></b> · <a href="https://luoaini1213.github.io/counterask-webmcp/">open live</a><br>
-A shop that asks back instead of guessing. Reading the whole sentence put the right product in the top ten for 99.9% of 800 generated sentences, up from 79.3%. The current version scores 99.3% on a new set.
+A shop that asks back instead of guessing. On 800 generated sentences, the right product is in the top ten 99.3% of the time.
 </td>
 </tr>
 </table>
