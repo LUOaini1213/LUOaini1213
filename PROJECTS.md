@@ -10,7 +10,7 @@ A workbench for civil, construction and tender work. One engine is measured: con
 
 - Coordinates, container counts and prices come from the packing tool; the model does not calculate them
 - High-risk posts (structure, geotechnical, safety and others) save nothing until a person types a confirmation
-- [Archived evaluation](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/eval/fanout16x8-2026-09-02/rollup.md): all 128 runs complete (16 cargo variants of 2 public samples × 8 rounds). The cargo fits in 71 of them; the other 57 return `can_fit=False` for a person to revise. This is a stability check on two public instances, not a benchmark on real shipments, and CI runs a 2×1 offline slice
+- [Archived evaluation](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/eval/fanout16x8-2026-09-02/rollup.md): all 128 runs complete (16 cargo variants of 2 public samples × 8 rounds). The cargo fits in 71 of them; the other 57 return `can_fit=False` for a person to revise. This is a stability check on two public instances with one piece of each item, not a benchmark on real shipments, and CI runs a 2×1 offline slice
 - Policy engine and failure recovery: refuse with a reason → retry → degrade with an audit trail → stop at the cost limit
 
 [Download a trial build (Releases)](https://github.com/LUOaini1213/civil-buddy/releases) · [one-page PRD with acceptance table](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)

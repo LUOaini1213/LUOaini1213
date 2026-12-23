@@ -20,7 +20,7 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 
 - Code computes coordinates, container counts and prices. The model does not calculate them.
 - For high-risk work, such as structural or safety documents, nothing is saved until a person types a confirmation.
-- In 128 archived packing runs, every run finishes and the cargo fits in 71; the other 57 go back to a person. The inputs come from two public samples, not real shipments.
+- In 128 archived packing runs, every run finishes and the cargo fits in 71; the other 57 go back to a person. The inputs are two small public samples with one piece of each item, not real shipments.
 
 [Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) (August version, without the packing planner) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md) (in Chinese)
 
@@ -81,7 +81,7 @@ Also: [Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs) ([live]
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/sg-logistics-resilience-monitor/"><img src="assets/logistics-stress.png" alt="Daily alert level from 2020 to 2026 with known disruptions marked"></a><br>
 <b><a href="https://github.com/LUOaini1213/sg-logistics-resilience-monitor">Logistics stress monitor</a></b> · <a href="https://luoaini1213.github.io/sg-logistics-resilience-monitor/">open live</a><br>
-17 early signals from public data, back-tested on 8 disruptions: 0.79 false alarms per signal and year. Data to October 2026.
+17 early signals from public data, back-tested on 8 disruptions: 0.79 false alarms per signal per year in the 2023 to 2026 test period. Data to October 2026.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/global-logistics-ops"><img src="assets/slotting.png" alt="Bar chart, warehouse walking saved by better slotting: 49.4% on synthetic orders, 23.0% on real orders"></a><br>

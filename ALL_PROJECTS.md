@@ -33,7 +33,7 @@
 - **[Rail delay claim audit](https://github.com/LUOaini1213/sg-rail-delay-claims-audit)**: A synthetic claim rechecked from raw logs: 27 of 33 planted errors found, and the payment falls by 13%.
 - **[Station compliance register](https://github.com/LUOaini1213/sg-rail-station-compliance-register)**: 58 legal and code obligations of a generic station turned into 381 dated tasks; 16 entries are still unverified.
 - **[Rail operator contracts](https://github.com/LUOaini1213/sg-rail-commercial-arrangements)**: Who carries the risk in four contract types: the chance of a loss is 24% under net cost and 3% under a service fee. Placeholder terms.
-- **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms for one train's air compressor: the most sensitive of four detectors reacts to all four leaks, at 5.9 false alarms a week, but early warning is not shown to beat chance.
+- **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms for one Porto metro train's air compressor: the most sensitive of four detectors raises an alarm before or during all four leaks, at 5.9 false alarms a week, but early warning is not shown to beat chance.
 
 ### BIM, bridges and façades
 
@@ -42,7 +42,7 @@
 - **[IFC pre-check for Singapore submissions](https://github.com/LUOaini1213/ifcsg-precheck)** ([live](https://luoaini1213.github.io/ifcsg-precheck/)): Checks a model against the IFC+SG mapping before a CORENET X submission and fills what the model already implies.
 - **[Façade shop drawings](https://github.com/LUOaini1213/facade-shop-drawings)**: Shop drawings, member lists and bar-cutting plans for the 810-panel façade model: 2,027 bars at a 76.7% yield. Not for construction.
 - **[3D town model from open data](https://github.com/LUOaini1213/sg-3d-city-lod1)**: 3,683 buildings of one Singapore town; 82.1% of the heights are an assumed 6 m.
-- **[Façade mock-up frame solver](https://github.com/LUOaini1213/facade-vmu-revit)**: Geometry, loads and a frame solver for a fictional mock-up. Unfinished: the Revit part is not written.
+- **[Façade mock-up frame solver](https://github.com/LUOaini1213/facade-vmu-revit)**: Geometry, loads and a frame solver for a fictional mock-up. Unfinished: the solver has not been run on the mock-up and there is no Revit model.
 
 ### Planning, roads and buildings
 
@@ -82,7 +82,7 @@
 ### Assistants and agents
 
 - **[Civil Buddy](https://github.com/LUOaini1213/civil-buddy)**: AI workbench for civil, construction and tender work. Code computes coordinates and container counts; a person confirms high-risk work.
-- **[Civil Buddy for façade contractors](https://github.com/LUOaini1213/civil-buddy-sme)**: Links each logistics clause of a tender to the packing plan. Team entry, 3rd in the SME category of the NUS-ISS Show Me Your Agents Hackathon 2026.
+- **[Civil Buddy for façade contractors](https://github.com/LUOaini1213/civil-buddy-sme)**: Links a tender's logistics clauses to the packing plan and hands what the plan cannot answer to a person. Team entry, 3rd in the SME category of the NUS-ISS Show Me Your Agents Hackathon 2026.
 - **[Counterask](https://github.com/LUOaini1213/counterask-webmcp)** ([live](https://luoaini1213.github.io/counterask-webmcp/)): A shop whose search tool asks back when the answer would be a guess. Reading the whole sentence raised the top-ten hit rate from 0.793 to 0.999 on 800 generated sentences; the current version scores 0.993 on a new set.
 - **[Glass Box](https://github.com/LUOaini1213/track1)**: Every agent run as a timeline, with secrets redacted and traces delivered even after a crash. Proof of concept.
 - **[Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant)**: Cited answers, digests and tool calls a person confirms, over a public mailing list. The best local model passes 61 of 74 tasks.
@@ -110,8 +110,8 @@
 
 ### Product, service design and security
 
-- **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype that halves modelled task time. Not yet tested with users.
-- **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 51 acceptance scenarios and a release plan for one public service checker; 29 of the scenarios run automatically against a prototype. Assumed team, no real sprint.
+- **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype of the worst-rated flow that halves modelled task time for one type of user. Not yet tested with users.
+- **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 51 acceptance scenarios and a release plan for a proposed web page that shows which licences and fees apply to a medical device; 29 of the scenarios run automatically against a prototype. Assumed team, no real sprint.
 - **[App review analysis](https://github.com/LUOaini1213/keeta-review-voc)** ([live](https://luoaini1213.github.io/keeta-review-voc/)): 2,572 public reviews from 7 markets. Customer service leads the complaints in 5 of the 6 markets with enough data.
 - **[Security review of four repositories](https://github.com/LUOaini1213/oss-security-review)**: Six scanners over my own projects, every hit read, fixes pushed to three.
 - **[AI engineering questions in Chinese](https://github.com/LUOaini1213/ai-engineering-interview-questions-company-wise-zh)**: Chinese translation of a public question list (Apache-2.0).
@@ -122,7 +122,7 @@
 
 ### Logistics and trade
 
-- **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 public early signals for Singapore's logistics sector, back-tested on 8 disruptions with 0.79 false alarms per signal and year.
+- **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 early signals from public data for Singapore's logistics sector, back-tested on 8 disruptions: 0.79 false alarms per signal per year in the 2023 to 2026 test period. Data to October 2026, not a live feed.
 - **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: A search heuristic on the 56 Solomon benchmark problems, checked against an exact solver on small cuts of them, then simulated drone delivery days.
 - **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum, 14 to 48% cheaper than first come, first served.
@@ -149,7 +149,7 @@
 - **[Traffic data lakehouse](https://github.com/LUOaini1213/sg-traffic-lakehouse)**: 3.6 million rows with no duplicate key after three forced crashes; two engines give the same tables.
 - **[Transit open-data API](https://github.com/LUOaini1213/sg-transit-cloud-api)**: Serverless and deployed by Terraform, to a local cloud emulator rather than a real account.
 - **[Early warning for course dropouts](https://github.com/LUOaini1213/learning-analytics-oulad)**: 10.7 million learning-platform clicks replayed week by week; in one test intake, 78% of the students flagged first at day 28 were truly at risk, against 41% overall. UK distance learning.
-- **[Jobs and skills](https://github.com/LUOaini1213/sg-jobs-skills-insights)**: 1,977 job roles linked to occupations, vacancies and wages; the official code ranks first for 45% of coded roles.
+- **[Jobs and skills](https://github.com/LUOaini1213/sg-jobs-skills-insights)**: 1,977 Singapore job roles linked to occupations, vacancies and wages. A text matcher ranks the official occupation code first for 45% of the 1,248 roles that have one.
 - **[Visitor arrivals forecast](https://github.com/LUOaini1213/sg-visitor-arrivals-forecast)**: Machine learning ties simple baselines 1 to 12 months ahead, and its 80% intervals held only 72.5% of the time after reopening.
-- **[Stress from a wrist sensor](https://github.com/LUOaini1213/wearable-stress-hrv)**: Wrist heart rate is within 1.6 bpm of a chest ECG on average when it is valid. Stress detection scores F1 0.87 to 0.94 on 15 public subjects, but a rule that only reads the recording clock gets 0.98.
+- **[Stress from a wrist sensor](https://github.com/LUOaini1213/wearable-stress-hrv)**: On 15 people in a public dataset, wrist heart rate is 1.6 bpm off a chest ECG on average but usable in only 19% of stress-task windows. Stress detection scores F1 0.87 to 0.94; a rule that only reads the clock gets 0.98, because the calm part always came first.
 - **[LP and MIP from scratch](https://github.com/LUOaini1213/lp-mip-from-scratch)**: My own solver, checked against HiGHS on every instance: how a problem is written matters more than the solver.
