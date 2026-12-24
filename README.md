@@ -18,7 +18,7 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 <a href="https://github.com/LUOaini1213/civil-buddy"><img src="assets/civil-buddy.png" alt="Civil Buddy output: each row links a tender clause to a figure from the packing plan and to one sentence of the reply; rows it cannot work out are marked for a person" width="100%"></a><br>
 <sub>The one-click demo, on a made-up tender and panel list.</sub>
 
-- Code computes coordinates, container counts and prices. The model does not calculate them.
+- Code computes coordinates and container counts. The model does not calculate them.
 - For high-risk work, such as structural or safety documents, nothing is saved until a person types a confirmation.
 - In 128 archived packing runs, every run finishes and the cargo fits in 71. In the other 57 at least one piece is wider than the container when laid flat, so they go back to a person. The inputs are two small public samples with one piece of each item, not real shipments.
 
@@ -66,7 +66,7 @@ Every agent run as a timeline, with known secret patterns masked and trace deliv
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/counterask-webmcp/"><img src="assets/counterask.png" alt="A search for belt answered with a question: what material are you after?"></a><br>
 <b><a href="https://github.com/LUOaini1213/counterask-webmcp">Counterask</a></b> · <a href="https://luoaini1213.github.io/counterask-webmcp/">open live</a><br>
-A shop that asks back instead of guessing. On 800 generated sentences, the right product is in the top ten 99.3% of the time.
+A shop that asks back instead of guessing. On sentences by writers who had never seen it, the right product is in the top ten 92% of the time.
 </td>
 </tr>
 </table>

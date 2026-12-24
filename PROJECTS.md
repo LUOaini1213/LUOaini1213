@@ -6,20 +6,20 @@ The short version is the [front page](README.md). [All projects](ALL_PROJECTS.md
 
 `NL → agent routing → deterministic tools → HITL → evaluation`
 
-A workbench for civil, construction and tender work. One engine is measured: container packing. The other 65 job-post skills are written procedures, not engines: a program fills in the draft, and the model only routes and explains.
+A workbench for civil, construction and tender work. One engine is measured: container packing. The other 65 job roles follow written procedures, not engines: a program fills in the draft, and the model only routes and explains.
 
-- Coordinates, container counts and prices come from the packing tool; the model does not calculate them
-- High-risk posts (structure, geotechnical, safety and others) save nothing until a person types a confirmation
+- Coordinates and container counts come from the packing tool; the model does not calculate them. Unit prices are only copied from a quote, never computed
+- High-risk roles (structure, geotechnical, safety and others) save nothing until a person types a confirmation
 - [Archived evaluation](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/eval/fanout16x8-2026-09-02/rollup.md): all 128 runs complete (16 cargo variants of 2 public samples × 8 rounds). The cargo fits in 71 of them. In the other 57 at least one piece is wider than the container when laid flat, so they return `can_fit=False` for a person to revise. This is a stability check on two public instances with one piece of each item, not a benchmark on real shipments; CI reruns two of the variants
 - Policy engine and failure recovery: refuse with a reason → retry → degrade with an audit trail → stop at the cost limit
 
-[Download a trial build (Releases)](https://github.com/LUOaini1213/civil-buddy/releases) · [one-page PRD with acceptance table](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)
+[Download a trial build (Releases)](https://github.com/LUOaini1213/civil-buddy/releases), August version, without the packing engine · [one-page PRD with acceptance table](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)
 
 ![Civil Buddy workbench](https://raw.githubusercontent.com/LUOaini1213/civil-buddy/main/docs/assets/workbench.png)
 
 ## Transport and civil engineering
 
-### [CE5001 — flooded multimodal networks](https://luoaini1213.github.io/#proj-ce5001) — evaluation / research
+### [CE5001 — flooded multimodal networks](https://luoaini1213.github.io/en.html#proj-ce5001) — evaluation / research
 
 200 simulation runs on two flooded Singapore districts (DEM + SUMO): five policies, from no rerouting to a cloud model, under 8 conditions with the same 5 seeds. At Marina, with a 2.5 m flood level and no in-car navigation, a simple rule cut resilience loss (RTA) by **62.2%** versus no rerouting. That is the best of the 8 conditions; the others range from 31% lower to 22% higher, and the two model policies cut it by at most 11.5%. Navigation rerouting alone cuts it by 57–77%. These runs had a unit error in the reroute trigger; see the corrigendum at the front of the report. [Report PDF](https://luoaini1213.github.io/files/CE5001_report.pdf)
 
@@ -57,7 +57,7 @@ Planners that see different inputs, scored on the full NAVSIM `navtest` split: 1
 
 ### [Counterask](https://github.com/LUOaini1213/counterask-webmcp) — a storefront whose tools ask back · [live](https://luoaini1213.github.io/counterask-webmcp/)
 
-Built for The WebMCP Challenge: a one-page menswear store on 9,901 real products (Amazon Reviews 2023) whose `search_products` tool returns **a question** when many products match and one more answer would narrow them down. Checkout is a form only a person can submit. No server, no model, zero tokens; checked by hand on Chrome 152 with WebMCP enabled. The store parses the whole sentence an agent relays: budget, refusals and stated attributes. On the same 800 generated sentences, adding the parser raises Hit@10 from 0.793 to **0.999**; refusals read as requirements fall from 100% to 0 and broken budgets in the top 10 from 31% to 0, counting only products that list a price (one in five). The current version scores 0.993 on a new set of sentences and 0.991 with a second set of phrasings. The benchmark shopper is simulated from product records. Teammate Cui Zixuan's independent implementation lives on the [`cuizi-rewrite`](https://github.com/LUOaini1213/counterask/tree/cuizi-rewrite) branch of the sibling repo; five of its ideas were folded back in.
+Built for The WebMCP Challenge: a one-page menswear store on 9,901 real products (Amazon Reviews 2023) whose `search_products` tool returns **a question** when many products match and one more answer would narrow them down. Checkout is a form only a person can submit. No server, no model, zero tokens; checked by hand on Chrome 152 with WebMCP enabled. The store parses the whole sentence an agent relays: budget, refusals and stated attributes. On 800 generated sentences, adding the parser raised Hit@10 from 0.793 to 0.999 and cut refusals read as requirements from 100% to 0, but those sentences were written along with the parser. On sentences by writers who had never seen it, that version scored 0.783 and took 70% of the refusals for wishes; after three rounds of repair, the same sentences, new to it as well, give **0.916** and 25%. What it still misreads is listed in the README. The benchmark shopper is simulated from product records. Teammate Cui Zixuan's independent implementation lives on the [`cuizi-rewrite`](https://github.com/LUOaini1213/counterask/tree/cuizi-rewrite) branch of the sibling repo; five of its ideas were folded back in.
 
 ### [EDA Copilot](https://github.com/LUOaini1213/eda-copilot) — flow Q&A over OpenROAD/ORFS that asks instead of guessing
 
