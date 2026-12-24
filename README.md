@@ -7,7 +7,7 @@ NUS MSc in Civil Engineering (Transport), graduating January 2027 · Singapore
 
 In my tools, code computes the numbers, a model routes the request and explains, and a person approves what matters. Then I measure whether that works.
 
-[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · **[All 100 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
+[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · **[All 101 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
 
 ## Civil Buddy
 
@@ -72,7 +72,7 @@ A shop that asks back instead of guessing. On test sentences written by language
 </table>
 
 Also: [Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs) ([live](https://luoaini1213.github.io/driving-3dgs/)) · [fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer) · [NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder) · [Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant) · [Ask the bus map](https://github.com/LUOaini1213/sg-transit-geo-assistant)<br>
-**[All 25 in AI and product →](ALL_PROJECTS.md#ai)**
+**[All 26 in AI and product →](ALL_PROJECTS.md#ai)**
 
 ## Data and logistics · 数据与物流
 
