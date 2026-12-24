@@ -1,7 +1,7 @@
 # Wenjie Luo · 罗文杰
 
-**An engineer who knows civil and transport work and builds AI tools.**<br>
-懂土木交通、会做 AI 工具的工程师。
+**An all-round engineer: civil and transport, AI tools and products, data and logistics.**<br>
+全能型工程师：土木交通、AI 工具和产品、数据和物流都能做。
 
 NUS MSc in Civil Engineering (Transport), graduating January 2027 · Singapore
 
