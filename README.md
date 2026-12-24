@@ -15,14 +15,14 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 
 **3rd place, SME category, NUS-ISS Show Me Your Agents Hackathon 2026.** A team award for the [façade-contractor version](https://github.com/LUOaini1213/civil-buddy-sme), built by Team Mintang, which I led.
 
-<a href="https://github.com/LUOaini1213/civil-buddy"><img src="assets/civil-buddy.png" alt="Civil Buddy output: each row links a tender clause to a figure from the packing plan and to one sentence of the reply; rows it cannot work out are marked for a person" width="100%"></a><br>
-<sub>The one-click demo, on a made-up tender and panel list.</sub>
+<a href="https://github.com/LUOaini1213/civil-buddy"><img src="assets/civil-buddy.png" alt="Civil Buddy result page after the panel list changed: 30 pieces, 13,920 kg, three 40HQ containers. A yellow box says what changed since the earlier list and which sentences of the reply to check again" width="100%"></a><br>
+<sub>The built-in example, a made-up tender and panel list: the list grew from 24 to 30 panels, and five sentences of the reply have to be checked again.</sub>
 
 - Code computes where each crate goes and how many containers are needed. The model does not calculate them.
 - When a high-risk job role such as structure or safety is selected, nothing is saved until a person confirms.
 - In 128 archived packing runs, every run finishes and the cargo fits in 71. In the other 57 at least one piece is wider than the container when laid flat, so they go back to a person. The inputs are two small public samples with one piece of each item, not real shipments.
 
-[Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) (August version, without the packing planner) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md) (in Chinese)
+[Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Try it on Windows](https://github.com/LUOaini1213/civil-buddy/releases/latest) (unzip and double-click, nothing to install) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md) (in Chinese)
 
 ## Transport and civil engineering · 交通与土木
 
