@@ -81,9 +81,9 @@
 
 ### Assistants and agents
 
-- **[Civil Buddy](https://github.com/LUOaini1213/civil-buddy)**: AI workbench for civil, construction and tender work. Code computes coordinates and container counts; a person confirms high-risk work.
+- **[Civil Buddy](https://github.com/LUOaini1213/civil-buddy)**: AI workbench for civil, construction and tender work. Code computes where each crate goes and how many containers are needed; a person confirms high-risk work.
 - **[Civil Buddy for façade contractors](https://github.com/LUOaini1213/civil-buddy-sme)**: Links a tender's logistics clauses to the packing plan and hands what the plan cannot answer to a person. Team entry, 3rd in the SME category of the NUS-ISS Show Me Your Agents Hackathon 2026.
-- **[Counterask](https://github.com/LUOaini1213/counterask-webmcp)** ([live](https://luoaini1213.github.io/counterask-webmcp/)): A shop whose search tool asks back when the answer would be a guess. On sentences by writers who had never seen it, the right product is in the top ten 92% of the time, up from 78% before the last repairs.
+- **[Counterask](https://github.com/LUOaini1213/counterask-webmcp)** ([live](https://luoaini1213.github.io/counterask-webmcp/)): A shop whose search tool asks back when the answer would be a guess. On test sentences written by language models that had never seen it, the right product is in the top ten 92% of the time, up from 78% before the last repairs.
 - **[Glass Box](https://github.com/LUOaini1213/track1)**: Every agent run as a timeline, with known secret patterns masked and trace delivery that resumes after a crash. Proof of concept.
 - **[Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant)**: Cited answers, digests and tool calls a person confirms, over a public mailing list. The best local model passes 61 of 74 tasks.
 - **[Ask the bus map](https://github.com/LUOaini1213/sg-transit-geo-assistant)**: Plain-English questions become checked, read-only SQL and a map layer. Best local model: 22 of 26 test questions.
