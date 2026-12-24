@@ -7,7 +7,7 @@ NUS MSc in Civil Engineering (Transport), graduating January 2027 · Singapore
 
 In my tools, code computes the numbers, a model routes the request and explains, and a person approves what matters. Then I measure whether that works.
 
-[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · [CVs](https://luoaini1213.github.io/resumes/) · **[All 99 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
+[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · [CVs](https://luoaini1213.github.io/resumes/) · **[All 100 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
 
 ## Civil Buddy
 
@@ -97,7 +97,7 @@ Freeze finished work, compare plans, confirm. A solver plans and a simulation re
 </table>
 
 Also: [Car registration warehouse](https://github.com/LUOaini1213/malaysia-auto-ask) · [Traffic data lakehouse](https://github.com/LUOaini1213/sg-traffic-lakehouse) · [Delivery routing](https://github.com/LUOaini1213/delivery-vrptw) · [Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling) · [Battery life prediction](https://github.com/LUOaini1213/battery-early-warning)<br>
-**[All 25 in data and logistics →](ALL_PROJECTS.md#data)**
+**[All 26 in data and logistics →](ALL_PROJECTS.md#data)**
 
 ## More
 
