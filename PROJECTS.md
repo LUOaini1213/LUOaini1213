@@ -13,7 +13,7 @@ A workbench for civil, construction and tender work. One engine is measured: con
 - [Archived evaluation](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/eval/fanout16x8-2026-09-02/rollup.md): all 128 runs complete (16 cargo variants of 2 public samples × 8 rounds). The cargo fits in 71 of them. In the other 57 at least one piece is wider than the container when laid flat, so they return `can_fit=False` for a person to revise. This is a stability check on two public instances with one piece of each item, not a benchmark on real shipments; CI reruns two of the variants
 - Policy engine and failure recovery: refuse with a reason → retry → degrade with an audit trail → stop at the cost limit
 
-[Download a trial build (Releases)](https://github.com/LUOaini1213/civil-buddy/releases), August version, without the packing engine · [one-page PRD with acceptance table](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)
+[Try it on Windows](https://github.com/LUOaini1213/civil-buddy/releases/latest): unzip and double-click, nothing to install · [one-page PRD with acceptance table](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md)
 
 ![Civil Buddy workbench](https://raw.githubusercontent.com/LUOaini1213/civil-buddy/main/docs/assets/workbench.png)
 
