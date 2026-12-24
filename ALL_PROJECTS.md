@@ -1,8 +1,8 @@
 # All projects by field
 
-100 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+101 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (49) · [AI and product](#ai) (25) · [Data and logistics](#data) (26)
+[Transport and civil engineering](#transport) (49) · [AI and product](#ai) (26) · [Data and logistics](#data) (26)
 
 <a name="transport"></a>
 
@@ -110,6 +110,7 @@
 
 ### Product, service design and security
 
+- **[Kitting board for data-centre racks](https://github.com/LUOaini1213/dc-kitting-board)** ([live](https://luoaini1213.github.io/dc-kitting-board/)): Shows which batches of racks still lack parts and when they can be installed. On simulated data, a simple rule for sharing scarce parts lifts racks installed on time from 48.2% to 64.2%, while those at least four weeks late rise from 4.5% to 15.0%.
 - **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype of the worst-rated flow that halves modelled task time for one type of user. Not yet tested with users.
 - **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 53 acceptance scenarios and a release plan for a proposed web page that shows which licences and fees apply to a medical device; 31 of the scenarios run automatically against a prototype. Assumed team, no real sprint.
 - **[App review analysis](https://github.com/LUOaini1213/keeta-review-voc)** ([live](https://luoaini1213.github.io/keeta-review-voc/)): 2,572 public App Store reviews of one food-delivery app in 7 markets, at most the latest 500 each. Customer service leads the complaints in 5 of the 6 markets with enough data.
