@@ -9,7 +9,7 @@ The short version is the [front page](README.md). [All projects](ALL_PROJECTS.md
 A workbench for civil, construction and tender work. One engine is measured: container packing. The other 65 job roles follow written procedures, not engines: a program fills in the draft, and the model routes and explains.
 
 - Where each crate goes and how many containers are needed come from the packing tool; the model does not calculate them. Unit prices are only copied from a quote, never computed
-- High-risk roles (structure, geotechnical, safety and others) save nothing until a person confirms
+- When a high-risk role is selected (structure, geotechnical, safety and others), nothing is saved until a person confirms. Still open: with no role selected, the Agent page of the Rust version leaves it to the model to load one
 - [Archived evaluation](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/eval/fanout16x8-2026-09-02/rollup.md): all 128 runs complete (16 cargo variants of 2 public samples × 8 rounds). The cargo fits in 71 of them. In the other 57 at least one piece is wider than the container when laid flat, so they return `can_fit=False` for a person to revise. This is a stability check on two public instances with one piece of each item, not a benchmark on real shipments; CI reruns two of the variants
 - Policy engine and failure recovery: refuse with a reason → retry → degrade with an audit trail → stop at the cost limit
 
@@ -35,7 +35,7 @@ Routing for a campus shuttle on a synthetic 23-node / 58-edge network. Heap Dijk
 
 ### [LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments) — how to grade LLM answers with LLM judges
 
-An A/B test fixed in advance: five local 3–4B judges and their juries on 400 answers whose correctness is known. One judge with a reference answer scores 93.2% [90.8, 95.5], the highest of all the pipelines. The planned comparison was a five-judge majority vote against the judge that led the pilot: 86.8% against 84.5%, 2.2 points, not significant (p = 0.078; [−0.25, 4.98] when whole questions are resampled). Without a reference answer that jury passed 65.3% of the wrong answers. The repo also audits 360 items of Project Moonshot's Singapore datasets, generates Singapore bus questions with exact answers, and runs the tests of Singapore's public starter kit for LLM applications on my own RAG app. [Cluster report](https://github.com/LUOaini1213/llm-eval-experiments/blob/main/results/e1/cluster_sensitivity.md).
+An A/B test fixed in advance: five local 3–4B judges and their juries on 400 answers whose correctness is known. One judge with a reference answer scores 93.2% [90.8, 95.5], the highest of the 34 pipelines in the main test. A five-judge vote with fitted weights later reached 94.5%, a difference that is not significant. The planned comparison was a five-judge majority vote against the judge that led the pilot: 86.8% against 84.5%, 2.2 points, not significant (p = 0.078; [−0.25, 4.98] when whole questions are resampled). Without a reference answer that jury passed 65.3% of the wrong answers. The repo also audits 360 items of Project Moonshot's Singapore datasets, generates Singapore bus questions with exact answers, and runs the tests of Singapore's public starter kit for LLM applications on my own RAG app. [Cluster report](https://github.com/LUOaini1213/llm-eval-experiments/blob/main/results/e1/cluster_sensitivity.md).
 
 ### [NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder) — what caps planning scores
 

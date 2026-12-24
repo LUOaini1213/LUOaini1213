@@ -7,7 +7,7 @@ NUS MSc in Civil Engineering (Transport), graduating January 2027 · Singapore
 
 In my tools, code computes the numbers, a model routes the request and explains, and a person approves what matters. Then I measure whether that works.
 
-[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · [CVs](https://luoaini1213.github.io/resumes/) · **[All 100 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
+[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · **[All 100 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
 
 ## Civil Buddy
 
@@ -19,7 +19,7 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 <sub>The one-click demo, on a made-up tender and panel list.</sub>
 
 - Code computes where each crate goes and how many containers are needed. The model does not calculate them.
-- High-risk job roles, such as structure and safety, save nothing until a person confirms.
+- When a high-risk job role such as structure or safety is selected, nothing is saved until a person confirms.
 - In 128 archived packing runs, every run finishes and the cargo fits in 71. In the other 57 at least one piece is wider than the container when laid flat, so they go back to a person. The inputs are two small public samples with one piece of each item, not real shipments.
 
 [Code](https://github.com/LUOaini1213/civil-buddy) · [Façade version](https://github.com/LUOaini1213/civil-buddy-sme) · [Trial build](https://github.com/LUOaini1213/civil-buddy/releases) (August version, without the packing planner) · [One-page product brief](https://github.com/LUOaini1213/civil-buddy/blob/main/docs/civil-buddy/prd-pack-ship.md) (in Chinese)
@@ -31,17 +31,17 @@ An AI workbench for civil, construction and tender work. Give it a tender and a 
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/sg-bus-network-monitor/"><img src="assets/bus-network.jpg" alt="Map of Singapore with bus links coloured by scheduled buses per hour"></a><br>
 <b><a href="https://github.com/LUOaini1213/sg-bus-network-monitor">Bus network monitor</a></b> · <a href="https://luoaini1213.github.io/sg-bus-network-monitor/">open live</a><br>
-Shared roads, demand and arrival times. Predicted arrivals are off by 42 seconds on average when the bus is under 2 minutes away, and by 104 at 10 to 20 minutes.
+Shared roads, demand and arrival times. At 41 stops on three main roads, predicted arrivals are off by 42 seconds on average when the bus is under 2 minutes away, and by 104 at 10 to 20 minutes. Actual arrivals are inferred from the same feed.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/bridge-bim"><img src="assets/bridge-bim.jpg" alt="3D model of a curved precast girder bridge"></a><br>
 <b><a href="https://github.com/LUOaini1213/bridge-bim">Curved bridge BIM</a></b><br>
-From road alignment to IFC 4.3: 1,470 elements, an erection schedule and 32 checks. Teaching-level.
+A fictional highway bridge from road alignment to IFC 4.3: 1,470 elements, an erection schedule and 32 checks. Teaching-level.
 </td>
 <td width="33%" valign="top">
 <a href="https://luoaini1213.github.io/ifcsg-precheck/"><img src="assets/ifc-precheck.png" alt="Report page listing passed checks, errors, warnings and filled values of a building model"></a><br>
-<b><a href="https://github.com/LUOaini1213/ifcsg-precheck">IFC pre-check</a></b> · <a href="https://luoaini1213.github.io/ifcsg-precheck/">open live</a><br>
-Checks a building model before submission in Singapore and fills in what the model already implies.
+<b><a href="https://github.com/LUOaini1213/ifcsg-precheck">IFC pre-check</a></b> · <a href="https://luoaini1213.github.io/ifcsg-precheck/">example report</a><br>
+Checks that a building model carries the data asked for in Singapore submissions and fills in what the model already implies. Not a code-compliance check.
 </td>
 </tr>
 </table>
@@ -56,7 +56,7 @@ Also: [Bus priority on one arterial](https://github.com/LUOaini1213/sg-bus-prior
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/llm-eval-experiments"><img src="assets/judges.png" alt="Bar chart, answers graded correctly of 400: one judge with a reference answer 93.2%, three judges with it 92.5%, one judge without it 60.0%, three judges without it 57.8%"></a><br>
 <b><a href="https://github.com/LUOaini1213/llm-eval-experiments">LLM judge experiments</a></b><br>
-Five small models grade 400 answers with known truth. The best single judge, given a reference answer, scores highest.
+Five small models grade 400 answers with known truth. No jury clearly beat the best single judge that had a reference answer.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/LUOaini1213/track1"><img src="assets/glass-box.png" alt="Timeline of one agent run with model calls, tool calls and policy checks"></a><br>

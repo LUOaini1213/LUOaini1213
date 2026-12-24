@@ -59,7 +59,7 @@ frame rate or memory usage. Every case retains its input and interpretation limi
 - `counterask-webmcp` is the selected storefront; the sibling `counterask` repository
   contains the independent teammate rewrite and branch history.
 - This profile and the [personal site](https://luoaini1213.github.io/) provide the
-  navigation and [seven-role CV library](https://luoaini1213.github.io/resumes/).
+  navigation and a [short selection by field](https://luoaini1213.github.io/resumes/).
   Nothing here depends on a private repository.
 
 A green CPU test job does not mean that a full GPU experiment or a live model call ran.
