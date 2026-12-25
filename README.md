@@ -7,7 +7,7 @@ NUS MSc in Civil Engineering (Transport), graduating January 2027 · Singapore
 
 In my tools, code computes the numbers, a model routes the request and explains, and a person approves what matters. Then I measure whether that works.
 
-[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · **[All 101 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
+[Website](https://luoaini1213.github.io/en.html) · [中文网站](https://luoaini1213.github.io) · **[All 112 projects by field](ALL_PROJECTS.md)** · e1576499@u.nus.edu · wenjiluo7@gmail.com
 
 ## Civil Buddy
 
