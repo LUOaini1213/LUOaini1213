@@ -1,8 +1,8 @@
 # All projects by field
 
-105 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+111 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (49) · [AI and product](#ai) (29) · [Data and logistics](#data) (27)
+[Transport and civil engineering](#transport) (49) · [AI and product](#ai) (32) · [Data and logistics](#data) (30)
 
 <a name="transport"></a>
 
@@ -100,6 +100,7 @@
 - **[LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments)**: Five small judges and their juries on 400 answers with known truth. The best single judge, given a reference answer, gets 93.2% right, and no jury clearly beat it.
 - **[NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder)**: What a driving planner gains from a map, object boxes and a learned speed, on 12,146 scenes.
 - **[fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer)**: FP32-class accuracy from FP16 tensor cores: 2.875× median speedup over the reference on a T4, most of it from fused attention.
+- **[Speech recognition in street noise](https://github.com/LUOaini1213/on-device-asr-check)** ([live](https://luoaini1213.github.io/on-device-asr-check/)): Five Mandarin models that run on the device, on 100 real recordings with noise mixed in by computer. The compressed streaming model gets 6.6% of the characters wrong as recorded and 25.7% in strong street noise.
 - **[vLLM on cards without tensor cores](https://github.com/LUOaini1213/vllm-sm75-throughput)**: In fp16 on a GTX 1650, throughput falls 10.9× between one and two requests. Missing tensor cores are the likely cause, not a proven one.
 - **[Fused LayerNorm in CUDA](https://github.com/LUOaini1213/cuda-fused-layernorm)**: A hand-written kernel against Triton on the same card: slower in all 12 cases.
 - **[RecAgent](https://github.com/LUOaini1213/recagent-techjam2026-track2)**: A model proposes, codes and scores ranking experiments: 0.6015 on test against a 0.5946 baseline.
@@ -114,9 +115,11 @@
 ### Product, service design and security
 
 - **[Kitting board for data-centre racks](https://github.com/LUOaini1213/dc-kitting-board)** ([live](https://luoaini1213.github.io/dc-kitting-board/)): Shows which batches of racks still lack parts and when they can be installed. On simulated data, a simple rule for sharing scarce parts lifts racks installed on time from 48.2% to 64.2%, while those at least four weeks late rise from 4.5% to 15.0%.
+- **[Storyboard to clip](https://github.com/LUOaini1213/storyboard-to-clip)** ([live](https://luoaini1213.github.io/storyboard-to-clip/)): One sentence becomes four pictures and a short clip. The job queue came through 23 server kills without paying twice for a picture; a plain loop with one fixed key per picture did as well. All money is simulated.
 - **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype of the worst-rated flow that halves modelled task time for one type of user. Not yet tested with users.
 - **[E-service product backlog](https://github.com/LUOaini1213/hsa-eservice-agile-backlog)** ([live](https://luoaini1213.github.io/hsa-eservice-agile-backlog/)): 34 user stories, 53 acceptance scenarios and a release plan for a proposed web page that shows which licences and fees apply to a medical device; 31 of the scenarios run automatically against a prototype. Assumed team, no real sprint.
 - **[App review analysis](https://github.com/LUOaini1213/keeta-review-voc)** ([live](https://luoaini1213.github.io/keeta-review-voc/)): 2,572 public App Store reviews of one food-delivery app in 7 markets, at most the latest 500 each. Customer service leads the complaints in 5 of the 6 markets with enough data.
+- **[Pool-robot app reviews](https://github.com/LUOaini1213/pool-robot-voc)**: 1,301 public App Store reviews of six pool-cleaner apps. App failures, lost connections and log-in trouble lead the low ratings, too close together to rank.
 - **[Security review of four repositories](https://github.com/LUOaini1213/oss-security-review)**: Six scanners over my own projects, every hit read, fixes pushed to three.
 - **[AI engineering questions in Chinese](https://github.com/LUOaini1213/ai-engineering-interview-questions-company-wise-zh)**: Chinese translation of a public question list (Apache-2.0).
 
@@ -132,9 +135,11 @@
 - **[Tote-robot warehouse study](https://github.com/LUOaini1213/tote-robot-warehouse-planner)** ([live](https://luoaini1213.github.io/tote-robot-warehouse-planner/)): Two years of real orders from a UK wholesaler, simulated day by day: 7 robots finish 95.3% of the first year's days on time, but at assumed equipment prices the payback is 22 years, so the advice is not to buy.
 - **[Warehouse network for faster delivery](https://github.com/LUOaini1213/ecommerce-warehouse-network)** ([live](https://luoaini1213.github.io/ecommerce-warehouse-network/)): On 29,490 real orders from a marketplace in Brazil, handing parcels over by the next working day would cut average delivery from 10.0 to 8.8 days at the same freight. A pilot warehouse in Rio, paid per parcel, comes next if a day saved is worth 6.6 reais. Warehouse fees are assumed.
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum; total cost is 14 to 48% below first come, first served, depending on the number of ships.
+- **[Ship schedule for a gas terminal](https://github.com/LUOaini1213/lng-terminal-adp)** ([live](https://luoaini1213.github.io/lng-terminal-adp/)): Drag a ship to another day and see the tank level, the berth clash and the rule in the way. Fictional terminal, rules from published documents.
 - **[Shipping schedule assistant](https://github.com/LUOaini1213/shipping-schedule-assistant)**: Answers with a citation or refuses; 10 of 18 unseen answerable questions exactly right. Invented schedule.
 - **[Cross-border quotation kit](https://github.com/LUOaini1213/cross-border-solution-kit)**: A shipment request becomes costed route options and a quotation. Freight rates are illustrative.
 - **[Customs onboarding checks](https://github.com/LUOaini1213/brokerage-onboard-assist)**: The readiness check flags 82.6% of shipment holds, an upper bound because the data is synthetic.
+- **[Oil trade clearing checks](https://github.com/LUOaini1213/swap-clearing-checks)**: Compares the three records of each simulated oil trade: 1,156 of 1,159 planted mistakes found, with 8 false alarms in 10,000 trades.
 - **[Waste collection planning](https://github.com/LUOaini1213/sg-waste-collection-ai)** ([live](https://luoaini1213.github.io/sg-waste-collection-ai/)): Routing, bin forecasting and simulation. On 486 real bins in Slovakia, the forecast of how full a bin is misses by 7.0 percentage points, against 8.4 for the best simple baseline.
 - **[New-product allocation](https://github.com/LUOaini1213/new-product-allocation)**: Splitting first stock by marginal value is worth 0.95% more than splitting it by past sales, on public retail data with assumed costs; the forecast does not clearly beat a median.
 
@@ -144,6 +149,7 @@
 - **[Fab capacity, four ways](https://github.com/LUOaini1213/fab-capacity-planner)**: People, not machines, limit a simulated five-machine teaching fab: 60.9 lots started a week, against 88.2 if staff were unlimited.
 - **[Fab process control](https://github.com/LUOaini1213/fab-process-control)**: On real sensor data, unsupervised alarms rank failures no better than chance. Control and experiments run on a simulator.
 - **[Cleanroom and chiller plant](https://github.com/LUOaini1213/fab-facilities-hvac)**: Cooling calculations, and fault detection on a simulated chiller plant; trained on July to December and tested on January to June, it raises false alarms in 39% of the fault-free hours.
+- **[Power, water and gas for a chip fab](https://github.com/LUOaini1213/fab-utility-forecast)**: Nine utilities over 16 quarters for a made-up plant, and a monthly electricity forecast for Taiwan's electronics industry, published before the official figures.
 - **[Tool hookup planner](https://github.com/LUOaini1213/tool-hookup-planner)**: 52 utility connections routed in 3D through a synthetic sub-fab without a clash, then costed and scheduled.
 - **[Lot tracing and defects](https://github.com/LUOaini1213/mini-mes-quality)**: Both planted causes found in 80% of 20 random runs. Real circuit-board images, synthetic factory records.
 - **[Battery life prediction](https://github.com/LUOaini1213/battery-early-warning)**: From the first 100 cycles of 124 public cells: the best of three rebuilt models is off by 92 and 171 cycles on the two test sets, against 91 and 173 in the paper.
