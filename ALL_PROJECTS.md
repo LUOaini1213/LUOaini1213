@@ -1,8 +1,8 @@
 # All projects by field
 
-105 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+107 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (49) · [AI and product](#ai) (29) · [Data and logistics](#data) (27)
+[Transport and civil engineering](#transport) (51) · [AI and product](#ai) (29) · [Data and logistics](#data) (27)
 
 <a name="transport"></a>
 
@@ -21,6 +21,7 @@
 - **[Campus shuttle routing](https://github.com/LUOaini1213/campus-bus-routing)**: Time-dependent shortest paths; four solvers agree on 600 of 600 queries. Synthetic network.
 - **[Bus fleet audit](https://github.com/LUOaini1213/sg-bus-fleet-audit)**: Asset and maintenance records of a synthetic 607-bus fleet: 77 of 85 planted errors found, with 59 false alarms.
 - **[Autonomous shuttle routes](https://github.com/LUOaini1213/sg-av-route-readiness)** ([live](https://luoaini1213.github.io/sg-av-route-readiness/)): Desk assessment of three announced routes, down to a 459-row risk register. Public data only.
+- **[Robotaxi help desk](https://github.com/LUOaini1213/robotaxi-service-ops)** ([live](https://luoaini1213.github.io/robotaxi-service-ops/)): Public California reports show where riders and cars get stuck; a prototype then ranks calls for help. On 126 made-up calls, keyword rules missed 12 of 66 urgent ones, and rules plus a small local model missed 1. No real rider has used it.
 - **[Car-sharing viability](https://github.com/LUOaini1213/sg-car-sharing-viability)**: A new round-trip shared car needs about 11.7 rented hours a day to break even. Operating costs are assumed.
 - **[Car-park feed health](https://github.com/LUOaini1213/sg-hdb-carpark-ops)**: 322 of 2,007 public car parks failed a data-health rule in four weeks; some may simply have been full.
 - **[Bus ridership in Power BI](https://github.com/LUOaini1213/sg-transport-powerbi)**: Ridership, corridor speeds and walking coverage, with every measure recomputed in Python.
@@ -47,6 +48,7 @@
 ### Planning, roads and buildings
 
 - **[Jurong East area study](https://github.com/LUOaini1213/sg-local-area-planning-study)**: 24% of residents live within 800 m of a metro exit, and 80% will once two new lines open.
+- **[Place data quality](https://github.com/LUOaini1213/place-data-quality)** ([live](https://luoaini1213.github.io/place-data-quality/)): Compares OpenStreetMap with government data in Singapore and lists 806 mismatches to review. Fixing the first 100 covers 53.7% of the estimated impact, against 12.8% in random order. In a sample of 130, 83 held up.
 - **[Street greenery and density](https://github.com/LUOaini1213/sg-streetscape-density)** ([live](https://luoaini1213.github.io/sg-streetscape-density/)): Greenery measured from street photos against planned density: density explains almost none of it.
 - **[Highway design calculations](https://github.com/LUOaini1213/highway-design-calcs)**: Geometry, earthwork and pavement for a 3 km road; 28 of 29 alignment checks pass and the miss is reported. Invented terrain.
 - **[Pavement maintenance planning](https://github.com/LUOaini1213/pavement-maintenance-ai)**: Condition forecasts and yearly budgets on North American road data; machine learning beats simple baselines only for cracking.
