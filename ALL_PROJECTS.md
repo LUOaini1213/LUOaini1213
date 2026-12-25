@@ -1,8 +1,8 @@
 # All projects by field
 
-101 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+107 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (49) · [AI and product](#ai) (26) · [Data and logistics](#data) (26)
+[Transport and civil engineering](#transport) (51) · [AI and product](#ai) (29) · [Data and logistics](#data) (27)
 
 <a name="transport"></a>
 
@@ -21,6 +21,7 @@
 - **[Campus shuttle routing](https://github.com/LUOaini1213/campus-bus-routing)**: Time-dependent shortest paths; four solvers agree on 600 of 600 queries. Synthetic network.
 - **[Bus fleet audit](https://github.com/LUOaini1213/sg-bus-fleet-audit)**: Asset and maintenance records of a synthetic 607-bus fleet: 77 of 85 planted errors found, with 59 false alarms.
 - **[Autonomous shuttle routes](https://github.com/LUOaini1213/sg-av-route-readiness)** ([live](https://luoaini1213.github.io/sg-av-route-readiness/)): Desk assessment of three announced routes, down to a 459-row risk register. Public data only.
+- **[Robotaxi help desk](https://github.com/LUOaini1213/robotaxi-service-ops)** ([live](https://luoaini1213.github.io/robotaxi-service-ops/)): Public California reports show where riders and cars get stuck; a prototype then ranks calls for help. On 126 made-up calls, keyword rules missed 12 of 66 urgent ones, and rules plus a small local model missed 1. No real rider has used it.
 - **[Car-sharing viability](https://github.com/LUOaini1213/sg-car-sharing-viability)**: A new round-trip shared car needs about 11.7 rented hours a day to break even. Operating costs are assumed.
 - **[Car-park feed health](https://github.com/LUOaini1213/sg-hdb-carpark-ops)**: 322 of 2,007 public car parks failed a data-health rule in four weeks; some may simply have been full.
 - **[Bus ridership in Power BI](https://github.com/LUOaini1213/sg-transport-powerbi)**: Ridership, corridor speeds and walking coverage, with every measure recomputed in Python.
@@ -47,6 +48,7 @@
 ### Planning, roads and buildings
 
 - **[Jurong East area study](https://github.com/LUOaini1213/sg-local-area-planning-study)**: 24% of residents live within 800 m of a metro exit, and 80% will once two new lines open.
+- **[Place data quality](https://github.com/LUOaini1213/place-data-quality)** ([live](https://luoaini1213.github.io/place-data-quality/)): Compares OpenStreetMap with government data in Singapore and lists 806 mismatches to review. Fixing the first 100 covers 53.7% of the estimated impact, against 12.8% in random order. In a sample of 130, 83 held up.
 - **[Street greenery and density](https://github.com/LUOaini1213/sg-streetscape-density)** ([live](https://luoaini1213.github.io/sg-streetscape-density/)): Greenery measured from street photos against planned density: density explains almost none of it.
 - **[Highway design calculations](https://github.com/LUOaini1213/highway-design-calcs)**: Geometry, earthwork and pavement for a 3 km road; 28 of 29 alignment checks pass and the miss is reported. Invented terrain.
 - **[Pavement maintenance planning](https://github.com/LUOaini1213/pavement-maintenance-ai)**: Condition forecasts and yearly budgets on North American road data; machine learning beats simple baselines only for cracking.
@@ -87,10 +89,12 @@
 - **[Glass Box](https://github.com/LUOaini1213/track1)**: Every agent run as a timeline, with known secret patterns masked and trace delivery that resumes after a crash. Proof of concept.
 - **[Workplace assistant](https://github.com/LUOaini1213/workplace-ai-assistant)**: Cited answers and digests over a public mailing list, and tool calls that a person confirms, on a mock calendar and task list. The best local model passes 61 of 74 tasks.
 - **[Ask the bus map](https://github.com/LUOaini1213/sg-transit-geo-assistant)**: Plain-English questions become checked, read-only SQL and a map layer. Best local model: 22 of 26 test questions.
+- **[Ask delivery data](https://github.com/LUOaini1213/ask-delivery-data)** ([live](https://luoaini1213.github.io/ask-delivery-data/)): One-sentence questions, in Chinese or English, over 99,441 public orders from Brazil; it asks back when something is unclear. On 60 unseen questions, 2 answers were wrong but looked right, against 16 when the same small model writes the SQL itself. On 40 everyday phrasings it missed its own 5% limit.
 - **[Ask the zoning plan](https://github.com/LUOaini1213/sg-masterplan-assistant)**: Zoning questions become a query, a table and a map; 14 of 20 right on a blind first run. Two planning areas.
 - **[Building-code search](https://github.com/LUOaini1213/fm-knowledge-assistant)**: Quotes the passages that may answer a question, with the clause and the PDF page. On 50 everyday questions set aside for one final test, the right sentence was among the results for 28.
 - **[EDA Copilot](https://github.com/LUOaini1213/eda-copilot)**: Answers chip-design flow questions with the source passage, or stops and says why; 14 of 20 on questions kept out of tuning. No language model.
 - **[ByteSize](https://github.com/LUOaini1213/track4)**: A shopping agent that decides when it has asked enough: 60 more first-place hits over 800 simulated sessions than without its extra questions, for slightly longer dialogues. No LLM calls.
+- **[Parcel service assistant](https://github.com/LUOaini1213/parcel-sales-assistant)** ([live](https://luoaini1213.github.io/parcel-sales-assistant/)): A Chinese chat assistant for a fictional cross-border parcel service. A program keeps the prices and the steps, a small local model does the talking: 48 of 70 scripted customer talks done right, against 32 for the model alone, but below the 80% set in advance.
 - **[LLM as approver](https://github.com/LUOaini1213/ce5212-llm-coordinator)**: Course project: rules propose, the model only approves. In one simulated run, 76% of 180 control steps had nothing to approve; it said yes to all 43 others.
 
 ### Model evaluation and performance
@@ -106,6 +110,7 @@
 
 - **[Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs)** ([live](https://luoaini1213.github.io/driving-3dgs/)): Eight seconds of road video rebuilt as a scene you can move through in the browser.
 - **[Traffic camera analytics](https://github.com/LUOaini1213/sg-traffic-camera-analytics)**: Fine-tuning lifts mAP50 from 0.413 to 0.539 on cameras the detector never saw, but a second training run reached only 0.477. The test set is 65 frames.
+- **[Lab report intake](https://github.com/LUOaini1213/lab-report-intake)** ([live](https://luoaini1213.github.io/lab-report-intake/)): A photo of a paper lab report becomes a table that a person checks. On 60 unseen synthetic sheets, 94.3% of the fields were read right and no wrong value went through without a flag. No real patient sheet was used.
 - **[RepostGuard](https://github.com/LUOaini1213/tiktok-techjam-2026-track5)**: Spots AI-generated images after compression, crops and noise: AUC 0.904 on the latest sealed test, 0.820 on an unseen generator. It sends 87% of views to a person.
 
 ### Product, service design and security
@@ -126,6 +131,7 @@
 - **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 early signals from public data for Singapore's logistics sector, back-tested on 8 disruptions: 0.79 false alarms per signal per year in the 2023 to 2026 test period. Data to October 2026, not a live feed.
 - **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: A search heuristic on the 56 Solomon benchmark problems, checked against an exact solver on small cuts of them, then simulated drone delivery days.
 - **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
+- **[Tote-robot warehouse study](https://github.com/LUOaini1213/tote-robot-warehouse-planner)** ([live](https://luoaini1213.github.io/tote-robot-warehouse-planner/)): Two years of real orders from a UK wholesaler, simulated day by day: 7 robots finish 95.3% of the first year's days on time, but at assumed equipment prices the payback is 22 years, so the advice is not to buy.
 - **[Warehouse network for faster delivery](https://github.com/LUOaini1213/ecommerce-warehouse-network)** ([live](https://luoaini1213.github.io/ecommerce-warehouse-network/)): On 29,490 real orders from a marketplace in Brazil, handing parcels over by the next working day would cut average delivery from 10.0 to 8.8 days at the same freight. A pilot warehouse in Rio, paid per parcel, comes next if a day saved is worth 6.6 reais. Warehouse fees are assumed.
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum; total cost is 14 to 48% below first come, first served, depending on the number of ships.
 - **[Shipping schedule assistant](https://github.com/LUOaini1213/shipping-schedule-assistant)**: Answers with a citation or refuses; 10 of 18 unseen answerable questions exactly right. Invented schedule.
