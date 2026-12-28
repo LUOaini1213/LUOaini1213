@@ -110,7 +110,7 @@
 
 ### Vision
 
-- **[Building-site safety camera](https://github.com/LUOaini1213/site-camera-checks)**: Points out people without a hard hat or vest in site video, for a person to confirm. On films from a second site it found 239 of 413 heads without a hard hat (58%), just under the 60% set in advance.
+- **[Building-site safety camera](https://github.com/LUOaini1213/site-camera-checks)**: Points out people without a hard hat or vest in site video, for a person to confirm. In a single test on 18 unseen films it found 78% of 370 heads without a hard hat and wrongly flagged 3.6% of 443 hard-hat sightings.
 - **[Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs)** ([live](https://luoaini1213.github.io/driving-3dgs/)): Eight seconds of road video rebuilt as a scene you can move through in the browser.
 - **[Traffic camera analytics](https://github.com/LUOaini1213/sg-traffic-camera-analytics)**: Fine-tuning lifts mAP50 from 0.413 to 0.539 on cameras the detector never saw, but a second training run reached only 0.477. The test set is 65 frames.
 - **[Lab report intake](https://github.com/LUOaini1213/lab-report-intake)** ([live](https://luoaini1213.github.io/lab-report-intake/)): A photo of a paper lab report becomes a table that a person checks. On 60 unseen synthetic sheets, 94.3% of the fields were read right and no wrong value went through without a flag. No real patient sheet was used.
