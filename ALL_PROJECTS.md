@@ -1,8 +1,8 @@
 # All projects by field
 
-107 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+109 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (51) · [AI and product](#ai) (29) · [Data and logistics](#data) (27)
+[Transport and civil engineering](#transport) (51) · [AI and product](#ai) (29) · [Data and logistics](#data) (29)
 
 <a name="transport"></a>
 
@@ -129,11 +129,12 @@
 ### Logistics and trade
 
 - **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 early signals from public data for Singapore's logistics sector, back-tested on 8 disruptions: 0.79 false alarms per signal per year in the 2023 to 2026 test period. Data to October 2026, not a live feed.
-- **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: A search heuristic on the 56 Solomon benchmark problems, checked against an exact solver on small cuts of them, then simulated drone delivery days.
+- **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: Column generation proves all 56 Solomon problems with 25 customers optimal, and 28 of 29 with 50 customers and narrow time windows; a search heuristic covers 100 customers, then simulated drone delivery days.
 - **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
 - **[Tote-robot warehouse study](https://github.com/LUOaini1213/tote-robot-warehouse-planner)** ([live](https://luoaini1213.github.io/tote-robot-warehouse-planner/)): Two years of real orders from a UK wholesaler, simulated day by day: 7 robots finish 95.3% of the first year's days on time, but at assumed equipment prices the payback is 22 years, so the advice is not to buy.
 - **[Warehouse network for faster delivery](https://github.com/LUOaini1213/ecommerce-warehouse-network)** ([live](https://luoaini1213.github.io/ecommerce-warehouse-network/)): On 29,490 real orders from a marketplace in Brazil, handing parcels over by the next working day would cut average delivery from 10.0 to 8.8 days at the same freight. A pilot warehouse in Rio, paid per parcel, comes next if a day saved is worth 6.6 reais. Warehouse fees are assumed.
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum; total cost is 14 to 48% below first come, first served, depending on the number of ships.
+- **[Ship, yard and train planning](https://github.com/LUOaini1213/rail-sea-intermodal-scheduling)** ([live](https://luoaini1213.github.io/rail-sea-intermodal-scheduling/)): Which train each shipment takes, where it waits, and what to change when a ship is late. On 15 generated cases, 12 to 15% cheaper than the best simple rule tried.
 - **[Shipping schedule assistant](https://github.com/LUOaini1213/shipping-schedule-assistant)**: Answers with a citation or refuses; 10 of 18 unseen answerable questions exactly right. Invented schedule.
 - **[Cross-border quotation kit](https://github.com/LUOaini1213/cross-border-solution-kit)**: A shipment request becomes costed route options and a quotation. Freight rates are illustrative.
 - **[Customs onboarding checks](https://github.com/LUOaini1213/brokerage-onboard-assist)**: The readiness check flags 82.6% of shipment holds, an upper bound because the data is synthetic.
@@ -142,6 +143,7 @@
 
 ### Factories and batteries
 
+- **[Job shop scheduling](https://github.com/LUOaini1213/job-shop-scheduling)** ([live](https://luoaini1213.github.io/job-shop-scheduling/)): 50 of 53 public benchmark problems solved to proven optimum. After a breakdown or a rush order, a new plan finishes 3.2% earlier on average than the best simple repair.
 - **[Replanning after a machine stops](https://github.com/LUOaini1213/manufacturing-planning-agent)** ([live](https://luoaini1213.github.io/manufacturing-planning-agent/)): Compare plans from one snapshot, keep finished work, confirm, continue. Small synthetic example, no language model.
 - **[Fab capacity, four ways](https://github.com/LUOaini1213/fab-capacity-planner)**: People, not machines, limit a simulated five-machine teaching fab: 60.9 lots started a week, against 88.2 if staff were unlimited.
 - **[Fab process control](https://github.com/LUOaini1213/fab-process-control)**: On real sensor data, unsupervised alarms rank failures no better than chance. Control and experiments run on a simulator.
