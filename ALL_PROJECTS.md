@@ -1,8 +1,8 @@
 # All projects by field
 
-116 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+117 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (51) · [AI and product](#ai) (33) · [Data and logistics](#data) (32)
+[Transport and civil engineering](#transport) (52) · [AI and product](#ai) (33) · [Data and logistics](#data) (32)
 
 <a name="transport"></a>
 
@@ -48,6 +48,7 @@
 ### Planning, roads and buildings
 
 - **[Jurong East area study](https://github.com/LUOaini1213/sg-local-area-planning-study)**: 24% of residents live within 800 m of a metro exit, and 80% will once two new lines open.
+- **[Public requests about roads](https://github.com/LUOaini1213/city-feedback-time-limits)**: 264,573 requests to New York's transport department. "Closed" may not mean "fixed": 29% of street light cases closed on exactly day 10. A forecast four weeks ahead was off by 26%, against 29% for the best simple method.
 - **[Place data quality](https://github.com/LUOaini1213/place-data-quality)** ([live](https://luoaini1213.github.io/place-data-quality/)): Compares OpenStreetMap with government data in Singapore and lists 806 mismatches to review. Fixing the first 100 covers 53.7% of the estimated impact, against 12.8% in random order. In a sample of 130, 83 held up.
 - **[Street greenery and density](https://github.com/LUOaini1213/sg-streetscape-density)** ([live](https://luoaini1213.github.io/sg-streetscape-density/)): Greenery measured from street photos against planned density: density explains almost none of it.
 - **[Highway design calculations](https://github.com/LUOaini1213/highway-design-calcs)**: Geometry, earthwork and pavement for a 3 km road; 28 of 29 alignment checks pass and the miss is reported. Invented terrain.
