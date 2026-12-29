@@ -111,6 +111,7 @@
 ### Vision
 
 - **[Building-site safety camera](https://github.com/LUOaini1213/site-camera-checks)**: Points out people without a hard hat or vest in site video, for a person to confirm. In a single test on 18 unseen films it found 78% of 370 heads without a hard hat and wrongly flagged 3.6% of 443 hard-hat sightings.
+- **[Workplace injury numbers: real change or chance?](https://github.com/LUOaini1213/sg-workplace-injury-changes)**: Tests 35 changes in Singapore's injury report for the first half of 2026. Only two, minor injuries and occupational diseases, are clearly more than chance; the rate of major injuries has fallen by 3.8% a year since 2022. [Page](https://luoaini1213.github.io/sg-workplace-injury-changes/) to check any two numbers.
 - **[Driving scene in 3D](https://github.com/LUOaini1213/driving-3dgs)** ([live](https://luoaini1213.github.io/driving-3dgs/)): Eight seconds of road video rebuilt as a scene you can move through in the browser.
 - **[Traffic camera analytics](https://github.com/LUOaini1213/sg-traffic-camera-analytics)**: Fine-tuning lifts mAP50 from 0.413 to 0.539 on cameras the detector never saw, but a second training run reached only 0.477. The test set is 65 frames.
 - **[Lab report intake](https://github.com/LUOaini1213/lab-report-intake)** ([live](https://luoaini1213.github.io/lab-report-intake/)): A photo of a paper lab report becomes a table that a person checks. On 60 unseen synthetic sheets, 94.3% of the fields were read right and no wrong value went through without a flag. No real patient sheet was used.
