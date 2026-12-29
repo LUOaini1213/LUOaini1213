@@ -1,6 +1,6 @@
 # All projects by field
 
-120 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+121 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
 [Transport and civil engineering](#transport) (52) · [AI and product](#ai) (33) · [Data and logistics](#data) (32)
 
@@ -119,6 +119,7 @@
 
 ### Product, service design and security
 
+- **[Short-video slot strategy](https://github.com/LUOaini1213/short-video-strategy-lab)** ([live](https://luoaini1213.github.io/short-video-strategy-lab/)): What to show in the random slot of a video feed, on public data: by offline estimate, picking well-rated videos raises long views from 9.0% to about 20%. Ends in a one-page proposal and a test plan; never run online.
 - **[Kitting board for data-centre racks](https://github.com/LUOaini1213/dc-kitting-board)** ([live](https://luoaini1213.github.io/dc-kitting-board/)): Shows which batches of racks still lack parts and when they can be installed. On simulated data, a simple rule for sharing scarce parts lifts racks installed on time from 48.2% to 64.2%, while those at least four weeks late rise from 4.5% to 15.0%.
 - **[Storyboard to clip](https://github.com/LUOaini1213/storyboard-to-clip)** ([live](https://luoaini1213.github.io/storyboard-to-clip/)): One sentence becomes four pictures and a short clip. The job queue came through 23 server kills without paying twice for a picture; a plain loop with one fixed key per picture did as well. All money is simulated.
 - **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype of the worst-rated flow that halves modelled task time for one type of user. Not yet tested with users.
