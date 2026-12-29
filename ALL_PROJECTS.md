@@ -1,6 +1,6 @@
 # All projects by field
 
-118 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+119 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
 [Transport and civil engineering](#transport) (52) · [AI and product](#ai) (33) · [Data and logistics](#data) (32)
 
@@ -142,6 +142,7 @@
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum; total cost is 14 to 48% below first come, first served, depending on the number of ships.
 - **[Ship, yard and train planning](https://github.com/LUOaini1213/rail-sea-intermodal-scheduling)** ([live](https://luoaini1213.github.io/rail-sea-intermodal-scheduling/)): Which train each shipment takes, where it waits, and what to change when a ship is late. On 15 generated cases, 12 to 15% cheaper than the best simple rule tried.
 - **[Ship schedule for a gas terminal](https://github.com/LUOaini1213/lng-terminal-adp)** ([live](https://luoaini1213.github.io/lng-terminal-adp/)): Drag a ship to another day and see the tank level, the berth clash and the rule in the way. Fictional terminal, rules from published documents.
+- **[Dry bulk voyage desk](https://github.com/LUOaini1213/dry-bulk-voyage-desk)**: An Excel workbook for one ship and three made-up cargoes: what each voyage earns per day, laytime and demurrage line by line, and a check that finds all seven planted errors in a demurrage claim.
 - **[Shipping schedule assistant](https://github.com/LUOaini1213/shipping-schedule-assistant)**: Answers with a citation or refuses; 10 of 18 unseen answerable questions exactly right. Invented schedule.
 - **[Cross-border quotation kit](https://github.com/LUOaini1213/cross-border-solution-kit)**: A shipment request becomes costed route options and a quotation. Freight rates are illustrative.
 - **[Customs onboarding checks](https://github.com/LUOaini1213/brokerage-onboard-assist)**: The readiness check flags 82.6% of shipment holds, an upper bound because the data is synthetic.
