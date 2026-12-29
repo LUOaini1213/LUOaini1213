@@ -1,6 +1,6 @@
 # All projects by field
 
-119 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+120 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
 [Transport and civil engineering](#transport) (52) · [AI and product](#ai) (33) · [Data and logistics](#data) (32)
 
@@ -136,6 +136,7 @@
 
 - **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 early signals from public data for Singapore's logistics sector, back-tested on 8 disruptions: 0.79 false alarms per signal per year in the 2023 to 2026 test period. Data to October 2026, not a live feed.
 - **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: Column generation proves all 56 Solomon problems with 25 customers optimal, and 28 of 29 with 50 customers and narrow time windows; a search heuristic covers 100 customers, then simulated drone delivery days.
+- **[Last-mile delivery times and dispatch](https://github.com/LUOaini1213/last-mile-eta-dispatch)** ([live](https://luoaini1213.github.io/last-mile-eta-dispatch/)): Delivery times estimated from 206,000 real parcel records: 72.3 minutes off on average, 4.2% better than the best simple rule. In a simulation, sending parcels in small batches raised on-time delivery by 3.1 points to 87.9%.
 - **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
 - **[Tote-robot warehouse study](https://github.com/LUOaini1213/tote-robot-warehouse-planner)** ([live](https://luoaini1213.github.io/tote-robot-warehouse-planner/)): Two years of real orders from a UK wholesaler, simulated day by day: 7 robots finish 95.3% of the first year's days on time, but at assumed equipment prices the payback is 22 years, so the advice is not to buy.
 - **[Warehouse network for faster delivery](https://github.com/LUOaini1213/ecommerce-warehouse-network)** ([live](https://luoaini1213.github.io/ecommerce-warehouse-network/)): On 29,490 real orders from a marketplace in Brazil, handing parcels over by the next working day would cut average delivery from 10.0 to 8.8 days at the same freight. A pilot warehouse in Rio, paid per parcel, comes next if a day saved is worth 6.6 reais. Warehouse fees are assumed.
