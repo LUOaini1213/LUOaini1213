@@ -1,8 +1,8 @@
 # All projects by field
 
-123 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+126 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
-[Transport and civil engineering](#transport) (53) · [AI and product](#ai) (36) · [Data and logistics](#data) (34)
+[Transport and civil engineering](#transport) (55) · [AI and product](#ai) (36) · [Data and logistics](#data) (35)
 
 <a name="transport"></a>
 
@@ -16,6 +16,7 @@
 - **[Traffic impact screening](https://github.com/LUOaini1213/sg-tia-screening)**: Three junctions near a housing site stay at or under 0.89 of capacity once signals are re-optimised. Background traffic is synthetic.
 - **[Night road works in stages](https://github.com/LUOaini1213/sg-road-works-staging)**: Lane-closure plans for an invented scheme and their simulated traffic effect: at most 1.4 s more per car, if night demand is 30% of the morning peak.
 - **[Traffic signal controller](https://github.com/LUOaini1213/traffic-signal-controller)**: Written in C++20 with a separate safety layer. In simulation, 16% less delay than a fixed plan at low demand, 30% more at saturation.
+- **[Junction signal check-up](https://github.com/LUOaini1213/junction-signal-checkup)** ([live](https://luoaini1213.github.io/junction-signal-checkup/)): How many tracked cars must a map app see before it may say a direction has too little or spare green time? Set on Los Angeles data and tested once on Atlanta: it said "green to spare" 501 times and was wrong 9 times, and gave no advice 97% of the time. No direction in the test truly lacked green, so that message is untested.
 - **[Ramp-metering test bench](https://github.com/LUOaini1213/sim-eval-agent)**: Tests controllers for the traffic lights on motorway on-ramps in the SUMO traffic simulator: changes one condition at a time to see what makes them fail, then re-checks the limits over 20 random runs. Synthetic road and demand.
 - **[Expressway weaving section](https://github.com/LUOaini1213/ce5203-aye-weaving)**: Group course project: video counts, simulation and ramp metering (traffic lights on the on-ramp). With entry delay counted, ramp metering does worse than nothing in 11 of 12 runs.
 - **[Campus shuttle routing](https://github.com/LUOaini1213/campus-bus-routing)**: Time-dependent shortest paths; four solvers agree on 600 of 600 queries. Synthetic network.
@@ -65,6 +66,7 @@
 - **[Water loss and leak detection](https://github.com/LUOaini1213/water-leak-detection)**: On a simulated public benchmark, detection is only modestly better than raising blind alarms.
 - **[Rooftop solar on bus depots and interchanges](https://github.com/LUOaini1213/sg-rooftop-solar-assessment)**: Desk estimate for eight roofs: 8.3 MWp and 11.5 GWh a year. The usable roof share is assumed.
 - **[Campus energy watch](https://github.com/LUOaini1213/campus-energy-watch)** ([live](https://luoaini1213.github.io/campus-energy-watch/)): Two years of real public meter readings from 76 campus buildings, turned into energy measures and daily alerts with SQL. On electricity, a simple rule finds 55.0% of planted faults and a tree model 58.2% at the same false-alarm rate, so the rule goes first.
+- **[Office cooling planner](https://github.com/LUOaini1213/office-cooling-planner)** ([live](https://luoaini1213.github.io/office-cooling-planner/)): A daily list for the engineer who runs an office building's air conditioning, from public one-minute data on a building in Bangkok. On 1,154 restarts after lunch, one fixed head start per area averaged 11.9 minutes and was on time 99.3% of the time. No engineer has used it, and no energy saving is claimed.
 - **[Air-quality data checks](https://github.com/LUOaini1213/sg-env-monitoring-qa)**: 997 live PM2.5 readings were later revised by 10 µg/m³ or more, and no detector reliably beat simple rules.
 
 ### Vehicle safety and driver assistance
@@ -141,6 +143,7 @@
 - **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: Column generation proves all 56 Solomon problems with 25 customers optimal, and 28 of 29 with 50 customers and narrow time windows; a search heuristic covers 100 customers, then simulated drone delivery days.
 - **[Last-mile delivery times and dispatch](https://github.com/LUOaini1213/last-mile-eta-dispatch)** ([live](https://luoaini1213.github.io/last-mile-eta-dispatch/)): Delivery times estimated from 206,000 real parcel records: 72.3 minutes off on average, 4.2% better than the best simple rule. In a simulation, sending parcels in small batches raised on-time delivery by 3.1 points to 87.9%.
 - **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
+- **[Supplier quote comparison](https://github.com/LUOaini1213/supplier-quote-compare)** ([live](https://luoaini1213.github.io/supplier-quote-compare/)): Turns quotation emails into one table by landed cost, and asks for missing terms before ranking anyone. In a one-time test on 40 simulated suppliers it read 97.9% of the stated terms correctly but found only 15 of 18 missing ones, below the 90% mark set in advance.
 - **[Tote-robot warehouse study](https://github.com/LUOaini1213/tote-robot-warehouse-planner)** ([live](https://luoaini1213.github.io/tote-robot-warehouse-planner/)): Two years of real orders from a UK wholesaler, simulated day by day: 7 robots finish 95.3% of the first year's days on time, but at assumed equipment prices the payback is 22 years, so the advice is not to buy.
 - **[Warehouse network for faster delivery](https://github.com/LUOaini1213/ecommerce-warehouse-network)** ([live](https://luoaini1213.github.io/ecommerce-warehouse-network/)): On 29,490 real orders from a marketplace in Brazil, handing parcels over by the next working day would cut average delivery from 10.0 to 8.8 days at the same freight. A pilot warehouse in Rio, paid per parcel, comes next if a day saved is worth 6.6 reais. Warehouse fees are assumed.
 - **[Berth and crane planning](https://github.com/LUOaini1213/port-berth-crane-scheduling)**: 21 of 25 generated cases solved to proven optimum; total cost is 14 to 48% below first come, first served, depending on the number of ships.
