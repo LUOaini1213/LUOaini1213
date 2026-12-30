@@ -1,6 +1,6 @@
 # All projects by field
 
-121 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
+123 public repositories, grouped the same way as the [front page](README.md). Each line says what the project does, what came out and, where it matters, the main limit.
 
 [Transport and civil engineering](#transport) (52) · [AI and product](#ai) (33) · [Data and logistics](#data) (32)
 
@@ -35,6 +35,7 @@
 - **[Station compliance register](https://github.com/LUOaini1213/sg-rail-station-compliance-register)**: 58 legal and code obligations of a generic station, and a 2027 calendar of 381 tasks for an invented list of equipment, most of them monthly lift and escalator checks. 16 entries are still unverified.
 - **[Rail operator contracts](https://github.com/LUOaini1213/sg-rail-commercial-arrangements)**: Who carries the risk in four contract types: the operator's chance of a loss is 24% if it keeps the fares and 3% if it is paid a fee. Without the assumed pandemic both are about 3%. Placeholder terms.
 - **[Metro compressor maintenance](https://github.com/LUOaini1213/metro-pt-predictive-maintenance)**: Sensor alarms for one Porto metro train's air compressor: the most sensitive of four detectors raises an alarm before or during all four leaks, at 5.9 false alarms a week, but early warning is not shown to beat chance.
+- **[Turnout fault reader](https://github.com/LUOaini1213/turnout-fault-reader)** ([live](https://luoaini1213.github.io/turnout-fault-reader/?lang=en)): Reads US railway accident reports and says whether the turnout itself failed, which part, and which rule applies. On 9,451 unread reports it finds 39.4% of the turnout faults and six keywords find 34.6%, with fewer false alarms. The line set beforehand was 10 points better, so it missed.
 
 ### BIM, bridges and façades
 
@@ -103,7 +104,7 @@
 - **[LLM judge experiments](https://github.com/LUOaini1213/llm-eval-experiments)**: Five small judges and their juries on 400 answers with known truth. The best single judge, given a reference answer, gets 93.2% right, and no jury clearly beat it.
 - **[NAVSIM ability ladder](https://github.com/LUOaini1213/navsim-ability-ladder)**: What a driving planner gains from a map, object boxes and a learned speed, on 12,146 scenes.
 - **[fp16x3 Transformer](https://github.com/LUOaini1213/fp16x3-transformer)**: FP32-class accuracy from FP16 tensor cores: 2.875× median speedup over the reference on a T4, most of it from fused attention.
-- **[Speech recognition in street noise](https://github.com/LUOaini1213/on-device-asr-check)** ([live](https://luoaini1213.github.io/on-device-asr-check/)): Five Mandarin models that run on the device, on 100 real recordings with noise mixed in by computer. The compressed streaming model gets 6.6% of the characters wrong as recorded and 25.7% in strong street noise.
+- **[Speech recognition in street noise](https://github.com/LUOaini1213/on-device-asr-check)** ([live](https://luoaini1213.github.io/on-device-asr-check/)): Mandarin models that run on the device, compared and then trained further on noisy speech. The large one gets 18.5% of the characters wrong in strong noise instead of 20.3%, on 250 new sentences. The small one missed its goal, and part of its gain comes from training speech that resembles the test. Noise mixed in by computer.
 - **[vLLM on cards without tensor cores](https://github.com/LUOaini1213/vllm-sm75-throughput)**: In fp16 on a GTX 1650, throughput falls 10.9× between one and two requests. Missing tensor cores are the likely cause, not a proven one.
 - **[Fused LayerNorm in CUDA](https://github.com/LUOaini1213/cuda-fused-layernorm)**: A hand-written kernel against Triton on the same card: slower in all 12 cases.
 - **[RecAgent](https://github.com/LUOaini1213/recagent-techjam2026-track2)**: A model proposes, codes and scores ranking experiments: 0.6015 on test against a 0.5946 baseline.
@@ -120,6 +121,7 @@
 ### Product, service design and security
 
 - **[Short-video slot strategy](https://github.com/LUOaini1213/short-video-strategy-lab)** ([live](https://luoaini1213.github.io/short-video-strategy-lab/)): What to show in the random slot of a video feed, on public data: by offline estimate, picking well-rated videos raises long views from 9.0% to about 20%. Ends in a one-page proposal and a test plan; never run online.
+- **[What drivers complain about](https://github.com/LUOaini1213/driver-app-voice)**: Bad App Store reviews of four delivery apps for drivers in eight Asian markets, the most common complaints with ranges, and three small pilots to try. AI-drafted labels, not yet checked by a person.
 - **[Kitting board for data-centre racks](https://github.com/LUOaini1213/dc-kitting-board)** ([live](https://luoaini1213.github.io/dc-kitting-board/)): Shows which batches of racks still lack parts and when they can be installed. On simulated data, a simple rule for sharing scarce parts lifts racks installed on time from 48.2% to 64.2%, while those at least four weeks late rise from 4.5% to 15.0%.
 - **[Storyboard to clip](https://github.com/LUOaini1213/storyboard-to-clip)** ([live](https://luoaini1213.github.io/storyboard-to-clip/)): One sentence becomes four pictures and a short clip. The job queue came through 23 server kills without paying twice for a picture; a plain loop with one fixed key per picture did as well. All money is simulated.
 - **[E-service usability review](https://github.com/LUOaini1213/hsa-eservice-ux-review)** ([live](https://luoaini1213.github.io/hsa-eservice-ux-review/)): 26 issues in two public medical-device services, and a prototype of the worst-rated flow that halves modelled task time for one type of user. Not yet tested with users.
@@ -136,7 +138,7 @@
 ### Logistics and trade
 
 - **[Logistics stress monitor](https://github.com/LUOaini1213/sg-logistics-resilience-monitor)** ([live](https://luoaini1213.github.io/sg-logistics-resilience-monitor/)): 17 early signals from public data for Singapore's logistics sector, back-tested on 8 disruptions: 0.79 false alarms per signal per year in the 2023 to 2026 test period. Data to October 2026, not a live feed.
-- **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: Column generation proves all 56 Solomon problems with 25 customers optimal, and 28 of 29 with 50 customers and narrow time windows; a search heuristic covers 100 customers, then simulated drone delivery days.
+- **[Delivery routing](https://github.com/LUOaini1213/delivery-vrptw)**: Column generation proves all 56 Solomon problems with 25 customers optimal, and 52 of 56 with 50 customers in 300 processor seconds each; the slowest step runs in Rust with identical answers. A search heuristic covers 100 customers, then simulated drone delivery days.
 - **[Last-mile delivery times and dispatch](https://github.com/LUOaini1213/last-mile-eta-dispatch)** ([live](https://luoaini1213.github.io/last-mile-eta-dispatch/)): Delivery times estimated from 206,000 real parcel records: 72.3 minutes off on average, 4.2% better than the best simple rule. In a simulation, sending parcels in small batches raised on-time delivery by 3.1 points to 87.9%.
 - **[Warehouse and stock policy](https://github.com/LUOaini1213/global-logistics-ops)**: Slotting saves 23% of walking on real orders against random placement, not the 49% seen on synthetic ones; plus stock policy, landed cost and returns.
 - **[Tote-robot warehouse study](https://github.com/LUOaini1213/tote-robot-warehouse-planner)** ([live](https://luoaini1213.github.io/tote-robot-warehouse-planner/)): Two years of real orders from a UK wholesaler, simulated day by day: 7 robots finish 95.3% of the first year's days on time, but at assumed equipment prices the payback is 22 years, so the advice is not to buy.
